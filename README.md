@@ -20,28 +20,28 @@ for my full profile, visit [ganeshtalluri.com](https://ganeshtalluri.com/)
   <tbody>
     <tr>
       <td width="18%">lifetime tokens</td>
-      <td width="36%">44,384,328,280 (44.38B)</td>
+      <td width="36%">44,535,433,602 (44.54B)</td>
       <td rowspan="6" width="46%" valign="middle" align="right"><img src="./assets/codex-token-trend.svg" alt="Codex tokens over time" width="500"></td>
     </tr>
     <tr>
       <td>est. API cost</td>
-      <td>$59,986.03</td>
+      <td>$60,190.25</td>
     </tr>
     <tr>
       <td>current streak</td>
-      <td>149 days</td>
+      <td>150 days</td>
     </tr>
     <tr>
       <td>daily history</td>
-      <td>Dec 8, 2025 -&gt; Nov 27, 2026</td>
+      <td>Dec 8, 2025 -&gt; Nov 28, 2026</td>
     </tr>
     <tr>
       <td>history tokens</td>
-      <td>44,384,328,280</td>
+      <td>44,535,433,602</td>
     </tr>
     <tr>
       <td>updated</td>
-      <td>Nov 27, 2026, 6:04 PM MST</td>
+      <td>Nov 28, 2026, 6:05 PM MST</td>
     </tr>
   </tbody>
 </table>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T01:04:32.581Z",
+  "generatedAt": "2026-11-29T01:05:07.309Z",
   "source": "OpenAI Codex account/usage/read",
   "scope": "account-lifetime",
   "pricing": {
@@ -17,22 +17,22 @@
   },
   "range": {
     "startDate": "2025-12-08",
-    "endDate": "2026-11-27"
+    "endDate": "2026-11-28"
   },
   "totals": {
-    "totalTokens": 44384328280,
-    "totalCost": 59986.02797303273
+    "totalTokens": 44535433602,
+    "totalCost": 60190.248886666566
   },
   "summary": {
-    "lifetimeTokens": 44384328280,
+    "lifetimeTokens": 44535433602,
     "peakDailyTokens": 2329066646,
     "longestRunningTurnSec": 397549,
-    "currentStreakDays": 149,
-    "longestStreakDays": 149
+    "currentStreakDays": 150,
+    "longestStreakDays": 150
   },
   "dailyCoverage": {
     "available": true,
-    "totalTokens": 44384328280,
+    "totalTokens": 44535433602,
     "lifetimeMinusDailyTokens": 0,
     "note": "Daily buckets are the history returned by OpenAI and can differ from the lifetime counter. No missing tokens are assigned to invented dates."
   },
@@ -1369,18 +1369,23 @@
     },
     {
       "date": "2026-11-27",
-      "totalTokens": 28298092,
-      "totalCost": 38.24525917316538
+      "totalTokens": 148336975,
+      "totalCost": 200.47945472218953
+    },
+    {
+      "date": "2026-11-28",
+      "totalTokens": 31066439,
+      "totalCost": 41.98671808482115
     }
   ],
   "theme": {
-    "date": "2026-11-27",
-    "name": "green 156",
-    "hue": 156,
-    "saturation": 82,
-    "lightness": 52,
-    "hex": "#20e999",
-    "light": "#78edbe",
-    "dark": "#09a566"
+    "date": "2026-11-28",
+    "name": "blue 218",
+    "hue": 218,
+    "saturation": 79,
+    "lightness": 57,
+    "hex": "#3b7ae8",
+    "light": "#91b3ee",
+    "dark": "#0d4cba"
   }
 }
