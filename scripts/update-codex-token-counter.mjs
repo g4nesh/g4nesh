@@ -4,7 +4,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readAccountUsage, buildAccountPayload } from './codex-account-usage.mjs';
+import { readCombinedUsage } from './combined-token-usage.mjs';
 import { verifyProfileTokenVisuals } from './token-visual-contract.mjs';
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
@@ -21,8 +21,7 @@ const endDate = currentDate(timezone);
 const noCommit = process.argv.includes('--no-commit');
 const noPush = process.argv.includes('--no-push');
 const pricing = JSON.parse(readFileSync(path.join(repoRoot, 'data', 'token-pricing.json'), 'utf8'));
-const usage = await readAccountUsage();
-const payload = { ...buildAccountPayload(usage, pricing), theme: dailyTheme(endDate) };
+const payload = { ...await readCombinedUsage(pricing), theme: dailyTheme(endDate) };
 
 mkdirSync(path.dirname(dataPath), { recursive: true });
 mkdirSync(path.dirname(svgPath), { recursive: true });
@@ -53,7 +52,7 @@ console.log(
 console.log(`Source: ${payload.source}`);
 console.log(`Range: ${payload.range.startDate} to ${payload.range.endDate}`);
 console.log(`Total tokens: ${payload.totals.totalTokens.toLocaleString('en-US')}`);
-console.log(`Estimated cost: $${payload.totals.totalCost.toFixed(2)}`);
+console.log(`Estimated cost: $${payload.totals.totalCost?.toFixed(2) ?? 'unavailable'}`);
 console.log(`Daily theme: ${payload.theme.name} (${payload.theme.hex})`);
 
 if (!noCommit) {
@@ -67,13 +66,13 @@ function renderSvg(payload, theme) {
   const total = compact(payload.totals.totalTokens);
   const exactTotal = integer(payload.totals.totalTokens);
   const costValue = money(payload.totals.totalCost);
-  const range = 'OpenAI account lifetime';
-  const active = payload.summary.currentStreakDays == null ? 'n/a' : integer(payload.summary.currentStreakDays);
-  const peak = payload.summary.peakDailyTokens == null ? 'n/a' : compact(payload.summary.peakDailyTokens);
+  const range = 'Codex account and saved Claude Code records';
+  const active = payload.sources.codex.summary.currentStreakDays == null ? 'n/a' : integer(payload.sources.codex.summary.currentStreakDays);
+  const peak = payload.sources.codex.summary.peakDailyTokens == null ? 'n/a' : compact(payload.sources.codex.summary.peakDailyTokens);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title desc">
-  <title id="title">Tokenmaxxing stats — OpenAI account lifetime</title>
-  <desc id="desc">${xml(`${exactTotal} Codex tokens tracked from ${range}. Updated ${updated}.`)}</desc>
+  <title id="title">My token usage</title>
+  <desc id="desc">${xml(`${exactTotal} recorded tokens tracked from ${range}. Updated ${updated}.`)}</desc>
   <defs>
     <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0%" stop-color="${xml(theme.light)}"/>
@@ -85,13 +84,13 @@ function renderSvg(payload, theme) {
   </defs>
   <rect width="${width}" height="${height}" rx="16" fill="#ffffff" filter="url(#shadow)"/>
   <rect x="0" y="0" width="8" height="${height}" rx="4" fill="url(#accent)"/>
-  <text x="32" y="40" fill="#111827" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="18" font-weight="700">Tokenmaxxing stats</text>
-  <text x="32" y="66" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="13">OpenAI account lifetime tokens across devices; refreshed periodically.</text>
+  <text x="32" y="40" fill="#111827" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="18" font-weight="700">My token usage</text>
+  <text x="32" y="66" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="13">Codex across devices; Claude Code from this Mac.</text>
   <text x="32" y="120" fill="#111827" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="44" font-weight="800">${xml(total)}</text>
   <text x="32" y="144" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="13">${xml(exactTotal)} total tokens</text>
   <g transform="translate(310 96)">
-    ${metric('Streak days', active, 0)}
-    ${metric('Peak day', peak, 120)}
+    ${metric('Codex streak', active, 0)}
+    ${metric('Codex peak', peak, 120)}
     ${metric('Est. cost', costValue, 240)}
   </g>
   <text x="310" y="156" fill="#374151" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="13">Estimated API equivalent; not actual spend</text>
@@ -140,8 +139,8 @@ function renderTrendSvg(payload, theme) {
   const total = compact(runningTotal);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title desc">
-  <title id="title">Codex tokens over time</title>
-  <desc id="desc">${xml(`Line graph of returned daily Codex tokens from ${start} to ${end}, ending at ${total}.`)}</desc>
+  <title id="title">Tokens over time</title>
+  <desc id="desc">${xml(`Line graph of recorded daily tokens from ${start} to ${end}, ending at ${total}.`)}</desc>
   <defs>
     <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
       <stop offset="0" stop-color="${xml(theme.dark)}"/>
@@ -158,7 +157,7 @@ function renderTrendSvg(payload, theme) {
   </defs>
   <rect width="${width}" height="${height}" rx="8" fill="#0d1117"/>
   <rect x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="8" fill="none" stroke="#30363d"/>
-  <text x="${pad.left}" y="22" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="13" font-weight="650">returned daily history</text>
+  <text x="${pad.left}" y="22" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="13" font-weight="650">recorded daily history</text>
   <text x="${width - pad.right}" y="22" text-anchor="end" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Arial,sans-serif" font-size="11">${xml(total)}</text>
   <g>
     ${grid}
@@ -221,11 +220,11 @@ function renderReadmeCounter(payload) {
   const updated = formatTimestamp(payload.generatedAt, timezone);
   const range = payload.daily.length ? `${displayDate(payload.range.startDate)} -> ${displayDate(payload.range.endDate)}` : 'unavailable';
   const rows = [
-    ['lifetime tokens', `${integer(payload.totals.totalTokens)} (${compact(payload.totals.totalTokens)})`],
+    ['recorded tokens', `${integer(payload.totals.totalTokens)} (${compact(payload.totals.totalTokens)})`],
     ['est. API cost', money(payload.totals.totalCost)],
-    ['current streak', payload.summary.currentStreakDays == null ? 'unavailable' : `${integer(payload.summary.currentStreakDays)} days`],
+    ['Codex tokens', integer(payload.sources.codex.totals.totalTokens)],
+    ['Claude Code tokens', integer(payload.sources.claudeCode.totals.totalTokens)],
     ['daily history', range],
-    ['history tokens', integer(payload.dailyCoverage.totalTokens)],
     ['updated', updated]
   ];
   const body = rows
@@ -235,13 +234,13 @@ function renderReadmeCounter(payload) {
         `      <td${index === 0 ? ' width="36%"' : ''}>${html(value)}</td>`
       ];
       if (index === 0) {
-        cells.push(`      <td rowspan="${rows.length}" width="46%" valign="middle" align="right"><img src="./assets/codex-token-trend.svg" alt="Codex tokens over time" width="500"></td>`);
+        cells.push(`      <td rowspan="${rows.length}" width="46%" valign="middle" align="right"><img src="./assets/codex-token-trend.svg" alt="Tokens over time" width="500"></td>`);
       }
       return `    <tr>\n${cells.join('\n')}\n    </tr>`;
     })
     .join('\n');
 
-  return `#### my codex usage across devices
+  return `#### my token usage, across all of my devices
 
 <table width="100%">
   <thead>
@@ -254,7 +253,11 @@ function renderReadmeCounter(payload) {
   <tbody>
 ${body}
   </tbody>
-</table>`;
+</table>
+
+Codex across devices · Claude Code from this Mac. Includes cached tokens; duplicate requests are counted once.
+
+<sub>API equivalent, not subscription spend. Codex uses a historical average; Claude uses model and cache rates. Missing days are unreported, not assumed to be zero.</sub>`;
 }
 
 function commitAndPush() {
@@ -266,7 +269,7 @@ function commitAndPush() {
     return;
   }
 
-  git(['commit', '-m', 'Update Codex token counter']);
+  git(['commit', '-m', 'Update token usage counter']);
 
   if (!noPush) {
     const branch = gitOutput(['branch', '--show-current']).trim() || 'main';
@@ -460,6 +463,7 @@ function compact(value) {
 }
 
 function money(value) {
+  if (value == null) return 'unavailable';
   return new Intl.NumberFormat('en-US', {
     style: 'currency',
     currency: 'USD',

@@ -7,7 +7,7 @@ hi! i'm ganesh and below you can find most of the projects i've worked on throug
 for my full profile, visit [ganeshtalluri.com](https://ganeshtalluri.com/)
 
 <!-- codex-token-counter:start -->
-#### my codex usage across devices
+#### my token usage, across all of my devices
 
 <table width="100%">
   <thead>
@@ -19,30 +19,34 @@ for my full profile, visit [ganeshtalluri.com](https://ganeshtalluri.com/)
   </thead>
   <tbody>
     <tr>
-      <td width="18%">lifetime tokens</td>
-      <td width="36%">44,613,159,443 (44.61B)</td>
-      <td rowspan="6" width="46%" valign="middle" align="right"><img src="./assets/codex-token-trend.svg" alt="Codex tokens over time" width="500"></td>
+      <td width="18%">recorded tokens</td>
+      <td width="36%">47,792,840,042 (47.79B)</td>
+      <td rowspan="6" width="46%" valign="middle" align="right"><img src="./assets/codex-token-trend.svg" alt="Tokens over time" width="500"></td>
     </tr>
     <tr>
       <td>est. API cost</td>
-      <td>$60,295.30</td>
+      <td>$62,912.32</td>
     </tr>
     <tr>
-      <td>current streak</td>
-      <td>150 days</td>
+      <td>Codex tokens</td>
+      <td>45,544,999,950</td>
+    </tr>
+    <tr>
+      <td>Claude Code tokens</td>
+      <td>2,247,840,092</td>
     </tr>
     <tr>
       <td>daily history</td>
-      <td>Dec 8, 2025 -&gt; Nov 28, 2026</td>
-    </tr>
-    <tr>
-      <td>history tokens</td>
-      <td>44,613,159,443</td>
+      <td>Dec 8, 2025 -&gt; Nov 29, 2026</td>
     </tr>
     <tr>
       <td>updated</td>
-      <td>Nov 29, 2026, 6:02 PM MST</td>
+      <td>Nov 30, 2026, 11:50 AM MST</td>
     </tr>
   </tbody>
 </table>
+
+Codex across devices · Claude Code from this Mac. Includes cached tokens; duplicate requests are counted once.
+
+<sub>API equivalent, not subscription spend. Codex uses a historical average; Claude uses model and cache rates. Missing days are unreported, not assumed to be zero.</sub>
 <!-- codex-token-counter:end -->

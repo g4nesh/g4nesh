@@ -1,1391 +1,3745 @@
 {
-  "generatedAt": "2026-11-30T01:02:53.553Z",
-  "source": "OpenAI Codex account/usage/read",
-  "scope": "account-lifetime",
-  "pricing": {
-    "usdPerMillionTokens": 1.3515137053468262,
-    "method": "Fixed historical blended average; not an OpenAI published rate or actual subscription bill.",
-    "baseline": {
-      "generatedAt": "2026-09-18T20:13:48.007Z",
-      "totalTokens": 13076963850,
-      "estimatedCostUSD": 17673.6958676,
-      "source": "Previously published profile estimate (ccusage, fast speed)"
+  "schemaVersion": 2,
+  "source": "Codex account + Claude Code records",
+  "scope": "recorded-usage",
+  "generatedAt": "2026-11-30T18:50:56.364Z",
+  "totals": {
+    "totalTokens": 47792840042,
+    "totalCost": 62912.32479831052
+  },
+  "sources": {
+    "codex": {
+      "generatedAt": "2026-11-30T18:50:55.435Z",
+      "source": "OpenAI Codex account/usage/read",
+      "scope": "account-lifetime",
+      "pricing": {
+        "usdPerMillionTokens": 1.3515137053468262,
+        "method": "Fixed historical blended average; not an OpenAI published rate or actual subscription bill.",
+        "baseline": {
+          "generatedAt": "2026-09-18T20:13:48.007Z",
+          "totalTokens": 13076963850,
+          "estimatedCostUSD": 17673.6958676,
+          "source": "Previously published profile estimate (ccusage, fast speed)"
+        },
+        "note": "No input/output/cache, model, or speed breakdown is returned by account/usage/read. This historical average is an assumption applied uniformly to all account tokens. Edit usdPerMillionTokens to change it.",
+        "type": "estimated-api-equivalent",
+        "formula": "tokens / 1,000,000 × usdPerMillionTokens"
+      },
+      "range": {
+        "startDate": "2025-12-08",
+        "endDate": "2026-11-29"
+      },
+      "totals": {
+        "totalTokens": 45544999950,
+        "totalCost": 61554.69164244551
+      },
+      "summary": {
+        "lifetimeTokens": 45544999950,
+        "peakDailyTokens": 2329066646,
+        "longestRunningTurnSec": 397549,
+        "currentStreakDays": 151,
+        "longestStreakDays": 151
+      },
+      "dailyCoverage": {
+        "available": true,
+        "totalTokens": 45544999950,
+        "lifetimeMinusDailyTokens": 0,
+        "note": "Daily buckets are the history returned by OpenAI and can differ from the lifetime counter. No missing tokens are assigned to invented dates."
+      },
+      "daily": [
+        {
+          "date": "2025-12-08",
+          "totalTokens": 1106491,
+          "totalCost": 1.495437751342915
+        },
+        {
+          "date": "2026-01-07",
+          "totalTokens": 1840073,
+          "totalCost": 2.486883878338651
+        },
+        {
+          "date": "2026-01-09",
+          "totalTokens": 474543,
+          "totalCost": 0.6413513682763989
+        },
+        {
+          "date": "2026-01-10",
+          "totalTokens": 30871627,
+          "totalCost": 41.723426996855125
+        },
+        {
+          "date": "2026-01-11",
+          "totalTokens": 6302170,
+          "totalCost": 8.517469128425608
+        },
+        {
+          "date": "2026-01-12",
+          "totalTokens": 18539719,
+          "totalCost": 25.05668432177896
+        },
+        {
+          "date": "2026-01-13",
+          "totalTokens": 514705,
+          "totalCost": 0.6956308617105381
+        },
+        {
+          "date": "2026-01-14",
+          "totalTokens": 10338415,
+          "totalCost": 13.972509564063207
+        },
+        {
+          "date": "2026-01-15",
+          "totalTokens": 1836699,
+          "totalCost": 2.4823238710968107
+        },
+        {
+          "date": "2026-01-16",
+          "totalTokens": 311626,
+          "totalCost": 0.42116680994241007
+        },
+        {
+          "date": "2026-01-21",
+          "totalTokens": 67967,
+          "totalCost": 0.09185833201130773
+        },
+        {
+          "date": "2026-01-23",
+          "totalTokens": 22051720,
+          "totalCost": 29.803201806470714
+        },
+        {
+          "date": "2026-01-24",
+          "totalTokens": 11248381,
+          "totalCost": 15.202341084462839
+        },
+        {
+          "date": "2026-01-26",
+          "totalTokens": 13841994,
+          "totalCost": 18.707644600328535
+        },
+        {
+          "date": "2026-01-27",
+          "totalTokens": 9294813,
+          "totalCost": 12.56206715813585
+        },
+        {
+          "date": "2026-01-28",
+          "totalTokens": 4255347,
+          "totalCost": 5.751159791506502
+        },
+        {
+          "date": "2026-01-29",
+          "totalTokens": 1580187,
+          "totalCost": 2.1356443875108853
+        },
+        {
+          "date": "2026-02-07",
+          "totalTokens": 6204297,
+          "totalCost": 8.385192427542199
+        },
+        {
+          "date": "2026-02-08",
+          "totalTokens": 20497894,
+          "totalCost": 27.703184671746477
+        },
+        {
+          "date": "2026-02-09",
+          "totalTokens": 29798097,
+          "totalCost": 40.27253648875414
+        },
+        {
+          "date": "2026-02-10",
+          "totalTokens": 11347569,
+          "totalCost": 15.33639502586878
+        },
+        {
+          "date": "2026-02-11",
+          "totalTokens": 39384,
+          "totalCost": 0.05322801577137941
+        },
+        {
+          "date": "2026-02-12",
+          "totalTokens": 359873,
+          "totalCost": 0.4863732916842784
+        },
+        {
+          "date": "2026-02-13",
+          "totalTokens": 2967699,
+          "totalCost": 4.010885871844071
+        },
+        {
+          "date": "2026-02-14",
+          "totalTokens": 398476,
+          "totalCost": 0.5385457752517819
+        },
+        {
+          "date": "2026-02-15",
+          "totalTokens": 4789525,
+          "totalCost": 6.473108679601259
+        },
+        {
+          "date": "2026-02-16",
+          "totalTokens": 816721,
+          "totalCost": 1.1038096249445652
+        },
+        {
+          "date": "2026-02-17",
+          "totalTokens": 2995702,
+          "totalCost": 4.048732310134898
+        },
+        {
+          "date": "2026-02-18",
+          "totalTokens": 7333804,
+          "totalCost": 9.911736618327375
+        },
+        {
+          "date": "2026-02-19",
+          "totalTokens": 1571453,
+          "totalCost": 2.123840266808386
+        },
+        {
+          "date": "2026-02-20",
+          "totalTokens": 1443145,
+          "totalCost": 1.9504302463027454
+        },
+        {
+          "date": "2026-02-21",
+          "totalTokens": 2422359,
+          "totalCost": 3.273851387770233
+        },
+        {
+          "date": "2026-02-24",
+          "totalTokens": 8993417,
+          "totalCost": 12.15472633339914
+        },
+        {
+          "date": "2026-02-25",
+          "totalTokens": 10900555,
+          "totalCost": 14.732249478386874
+        },
+        {
+          "date": "2026-02-26",
+          "totalTokens": 7537533,
+          "totalCost": 10.187079154003978
+        },
+        {
+          "date": "2026-02-27",
+          "totalTokens": 366335,
+          "totalCost": 0.4951067732482296
+        },
+        {
+          "date": "2026-02-28",
+          "totalTokens": 8860762,
+          "totalCost": 11.975441282816353
+        },
+        {
+          "date": "2026-03-01",
+          "totalTokens": 8629638,
+          "totalCost": 11.663074029181775
+        },
+        {
+          "date": "2026-03-02",
+          "totalTokens": 972419,
+          "totalCost": 1.3142376058396554
+        },
+        {
+          "date": "2026-03-03",
+          "totalTokens": 17718320,
+          "totalCost": 23.946552315720776
+        },
+        {
+          "date": "2026-03-04",
+          "totalTokens": 3441951,
+          "totalCost": 4.651843949632214
+        },
+        {
+          "date": "2026-03-05",
+          "totalTokens": 5536090,
+          "totalCost": 7.482101509033511
+        },
+        {
+          "date": "2026-03-06",
+          "totalTokens": 4294099,
+          "totalCost": 5.803533650616101
+        },
+        {
+          "date": "2026-03-07",
+          "totalTokens": 21602,
+          "totalCost": 0.02919539906290214
+        },
+        {
+          "date": "2026-03-08",
+          "totalTokens": 5175430,
+          "totalCost": 6.994664576063125
+        },
+        {
+          "date": "2026-03-09",
+          "totalTokens": 16141294,
+          "totalCost": 21.815180063032493
+        },
+        {
+          "date": "2026-03-10",
+          "totalTokens": 6282367,
+          "totalCost": 8.490705102518625
+        },
+        {
+          "date": "2026-03-11",
+          "totalTokens": 11933097,
+          "totalCost": 16.127744142733096
+        },
+        {
+          "date": "2026-03-12",
+          "totalTokens": 21606780,
+          "totalCost": 29.201859298413698
+        },
+        {
+          "date": "2026-03-13",
+          "totalTokens": 6965600,
+          "totalCost": 9.414103865963853
+        },
+        {
+          "date": "2026-03-14",
+          "totalTokens": 59089,
+          "totalCost": 0.07985959333523862
+        },
+        {
+          "date": "2026-03-15",
+          "totalTokens": 7667252,
+          "totalCost": 10.362396160347865
+        },
+        {
+          "date": "2026-03-16",
+          "totalTokens": 4352091,
+          "totalCost": 5.881910633416574
+        },
+        {
+          "date": "2026-03-17",
+          "totalTokens": 4437504,
+          "totalCost": 5.997347473531362
+        },
+        {
+          "date": "2026-03-18",
+          "totalTokens": 6766984,
+          "totalCost": 9.145671619862688
+        },
+        {
+          "date": "2026-03-19",
+          "totalTokens": 347461,
+          "totalCost": 0.4695983035735136
+        },
+        {
+          "date": "2026-03-20",
+          "totalTokens": 4877497,
+          "totalCost": 6.592004043288029
+        },
+        {
+          "date": "2026-03-21",
+          "totalTokens": 769887,
+          "totalCost": 1.040512832068352
+        },
+        {
+          "date": "2026-03-22",
+          "totalTokens": 11567837,
+          "totalCost": 15.634090246718115
+        },
+        {
+          "date": "2026-03-23",
+          "totalTokens": 21022337,
+          "totalCost": 28.411976573919684
+        },
+        {
+          "date": "2026-03-24",
+          "totalTokens": 17356295,
+          "totalCost": 23.457270566542594
+        },
+        {
+          "date": "2026-03-25",
+          "totalTokens": 66631830,
+          "totalCost": 90.05383145733981
+        },
+        {
+          "date": "2026-03-26",
+          "totalTokens": 44012417,
+          "totalCost": 59.483384780939645
+        },
+        {
+          "date": "2026-03-28",
+          "totalTokens": 5036203,
+          "totalCost": 6.806497377408803
+        },
+        {
+          "date": "2026-03-29",
+          "totalTokens": 39322986,
+          "totalCost": 53.145554514161375
+        },
+        {
+          "date": "2026-03-30",
+          "totalTokens": 38061831,
+          "totalCost": 51.441086247094695
+        },
+        {
+          "date": "2026-03-31",
+          "totalTokens": 24295507,
+          "totalCost": 32.83571068884976
+        },
+        {
+          "date": "2026-04-01",
+          "totalTokens": 22336656,
+          "totalCost": 30.18829671561742
+        },
+        {
+          "date": "2026-04-02",
+          "totalTokens": 10504380,
+          "totalCost": 14.196813536171094
+        },
+        {
+          "date": "2026-04-03",
+          "totalTokens": 26886316,
+          "totalCost": 36.33722456028566
+        },
+        {
+          "date": "2026-04-04",
+          "totalTokens": 11930972,
+          "totalCost": 16.124872176109236
+        },
+        {
+          "date": "2026-04-05",
+          "totalTokens": 30629837,
+          "totalCost": 41.396644498039315
+        },
+        {
+          "date": "2026-04-06",
+          "totalTokens": 85574719,
+          "totalCost": 115.65540555970345
+        },
+        {
+          "date": "2026-04-07",
+          "totalTokens": 8095981,
+          "totalCost": 10.941829279727504
+        },
+        {
+          "date": "2026-04-09",
+          "totalTokens": 880637,
+          "totalCost": 1.1901929749355131
+        },
+        {
+          "date": "2026-04-11",
+          "totalTokens": 4697605,
+          "totalCost": 6.348877539805778
+        },
+        {
+          "date": "2026-04-13",
+          "totalTokens": 6144111,
+          "totalCost": 8.303850223672194
+        },
+        {
+          "date": "2026-04-17",
+          "totalTokens": 2107339,
+          "totalCost": 2.848097540311876
+        },
+        {
+          "date": "2026-04-18",
+          "totalTokens": 426381749,
+          "totalCost": 576.2607774832504
+        },
+        {
+          "date": "2026-04-19",
+          "totalTokens": 406409442,
+          "totalCost": 549.2679308453561
+        },
+        {
+          "date": "2026-04-20",
+          "totalTokens": 91953151,
+          "totalCost": 124.27594382632623
+        },
+        {
+          "date": "2026-04-21",
+          "totalTokens": 3893972,
+          "totalCost": 5.262756526236792
+        },
+        {
+          "date": "2026-04-23",
+          "totalTokens": 7947004,
+          "totalCost": 10.74048482244605
+        },
+        {
+          "date": "2026-04-24",
+          "totalTokens": 5875419,
+          "totalCost": 7.940709303155145
+        },
+        {
+          "date": "2026-04-29",
+          "totalTokens": 2209260,
+          "totalCost": 2.9858451686745293
+        },
+        {
+          "date": "2026-05-14",
+          "totalTokens": 1307450,
+          "totalCost": 1.767036594055708
+        },
+        {
+          "date": "2026-05-15",
+          "totalTokens": 8250753,
+          "totalCost": 11.151005758931442
+        },
+        {
+          "date": "2026-05-16",
+          "totalTokens": 5523111,
+          "totalCost": 7.464560212651815
+        },
+        {
+          "date": "2026-05-18",
+          "totalTokens": 5932863,
+          "totalCost": 8.018345656445089
+        },
+        {
+          "date": "2026-05-19",
+          "totalTokens": 4107307,
+          "totalCost": 5.5510817025669565
+        },
+        {
+          "date": "2026-05-20",
+          "totalTokens": 1004313,
+          "totalCost": 1.357342783957987
+        },
+        {
+          "date": "2026-05-21",
+          "totalTokens": 2556327,
+          "totalCost": 3.4549109758481364
+        },
+        {
+          "date": "2026-06-05",
+          "totalTokens": 240276890,
+          "totalCost": 324.7375099131118
+        },
+        {
+          "date": "2026-06-06",
+          "totalTokens": 57941407,
+          "totalCost": 78.30860566757853
+        },
+        {
+          "date": "2026-06-07",
+          "totalTokens": 5419834,
+          "totalCost": 7.324979931704711
+        },
+        {
+          "date": "2026-06-08",
+          "totalTokens": 397175,
+          "totalCost": 0.5367874559211258
+        },
+        {
+          "date": "2026-06-09",
+          "totalTokens": 12077052,
+          "totalCost": 16.3223012981863
+        },
+        {
+          "date": "2026-06-10",
+          "totalTokens": 3500525,
+          "totalCost": 4.731007513409199
+        },
+        {
+          "date": "2026-06-11",
+          "totalTokens": 2776563,
+          "totalCost": 3.7525629482588996
+        },
+        {
+          "date": "2026-06-12",
+          "totalTokens": 84866488,
+          "totalCost": 114.69822165665197
+        },
+        {
+          "date": "2026-06-13",
+          "totalTokens": 45679382,
+          "totalCost": 61.73631082477311
+        },
+        {
+          "date": "2026-06-14",
+          "totalTokens": 52520135,
+          "totalCost": 70.98168225916554
+        },
+        {
+          "date": "2026-06-15",
+          "totalTokens": 12221271,
+          "totalCost": 16.517215253257714
+        },
+        {
+          "date": "2026-06-16",
+          "totalTokens": 5920479,
+          "totalCost": 8.001608510718073
+        },
+        {
+          "date": "2026-06-17",
+          "totalTokens": 22128881,
+          "totalCost": 29.90748595548898
+        },
+        {
+          "date": "2026-06-18",
+          "totalTokens": 13514919,
+          "totalCost": 18.265598255152224
+        },
+        {
+          "date": "2026-06-19",
+          "totalTokens": 45438227,
+          "totalCost": 61.4103865371602
+        },
+        {
+          "date": "2026-06-20",
+          "totalTokens": 88150129,
+          "totalCost": 119.13610747159073
+        },
+        {
+          "date": "2026-06-21",
+          "totalTokens": 171837569,
+          "totalCost": 232.24082959698092
+        },
+        {
+          "date": "2026-06-22",
+          "totalTokens": 74996499,
+          "totalCost": 101.35879625152955
+        },
+        {
+          "date": "2026-06-23",
+          "totalTokens": 31099056,
+          "totalCost": 42.03080040734845
+        },
+        {
+          "date": "2026-06-24",
+          "totalTokens": 89912630,
+          "totalCost": 121.51815172877821
+        },
+        {
+          "date": "2026-06-25",
+          "totalTokens": 18424944,
+          "totalCost": 24.901564336247773
+        },
+        {
+          "date": "2026-06-26",
+          "totalTokens": 3815379,
+          "totalCost": 5.156537009592468
+        },
+        {
+          "date": "2026-06-27",
+          "totalTokens": 50576113,
+          "totalCost": 68.35430988266978
+        },
+        {
+          "date": "2026-06-28",
+          "totalTokens": 106335261,
+          "totalCost": 143.71356260313186
+        },
+        {
+          "date": "2026-06-29",
+          "totalTokens": 21288954,
+          "totalCost": 28.77231310349814
+        },
+        {
+          "date": "2026-06-30",
+          "totalTokens": 110001728,
+          "totalCost": 148.66884300383373
+        },
+        {
+          "date": "2026-07-02",
+          "totalTokens": 71091748,
+          "totalCost": 96.08147175906282
+        },
+        {
+          "date": "2026-07-03",
+          "totalTokens": 22123507,
+          "totalCost": 29.90022292083645
+        },
+        {
+          "date": "2026-07-04",
+          "totalTokens": 15714868,
+          "totalCost": 21.238859479716268
+        },
+        {
+          "date": "2026-07-05",
+          "totalTokens": 62513614,
+          "totalCost": 84.48800609176122
+        },
+        {
+          "date": "2026-07-06",
+          "totalTokens": 70941121,
+          "totalCost": 95.87789730416755
+        },
+        {
+          "date": "2026-07-07",
+          "totalTokens": 58407295,
+          "totalCost": 78.93825968473516
+        },
+        {
+          "date": "2026-07-08",
+          "totalTokens": 43043427,
+          "totalCost": 58.17378151559563
+        },
+        {
+          "date": "2026-07-09",
+          "totalTokens": 181891759,
+          "totalCost": 245.82920517814193
+        },
+        {
+          "date": "2026-07-10",
+          "totalTokens": 227956085,
+          "totalCost": 308.0857730947061
+        },
+        {
+          "date": "2026-07-11",
+          "totalTokens": 161957072,
+          "totalCost": 218.88720248584275
+        },
+        {
+          "date": "2026-07-12",
+          "totalTokens": 196454563,
+          "totalCost": 265.51103437242153
+        },
+        {
+          "date": "2026-07-13",
+          "totalTokens": 241774231,
+          "totalCost": 326.76118679618946
+        },
+        {
+          "date": "2026-07-14",
+          "totalTokens": 146506902,
+          "totalCost": 198.00608598090434
+        },
+        {
+          "date": "2026-07-15",
+          "totalTokens": 266715884,
+          "totalCost": 360.4701726596943
+        },
+        {
+          "date": "2026-07-16",
+          "totalTokens": 430184453,
+          "totalCost": 581.4001840566276
+        },
+        {
+          "date": "2026-07-17",
+          "totalTokens": 568492254,
+          "totalCost": 768.3250726645091
+        },
+        {
+          "date": "2026-07-18",
+          "totalTokens": 367784766,
+          "totalCost": 497.06615186677544
+        },
+        {
+          "date": "2026-07-19",
+          "totalTokens": 985502645,
+          "totalCost": 1331.920331373048
+        },
+        {
+          "date": "2026-07-20",
+          "totalTokens": 417058951,
+          "totalCost": 563.6608882140704
+        },
+        {
+          "date": "2026-07-21",
+          "totalTokens": 63414319,
+          "totalCost": 85.70532124373564
+        },
+        {
+          "date": "2026-07-22",
+          "totalTokens": 14269580,
+          "totalCost": 19.285532939542964
+        },
+        {
+          "date": "2026-07-23",
+          "totalTokens": 26387315,
+          "totalCost": 35.66281786980389
+        },
+        {
+          "date": "2026-07-24",
+          "totalTokens": 37350658,
+          "totalCost": 50.47992619072208
+        },
+        {
+          "date": "2026-07-25",
+          "totalTokens": 69784305,
+          "totalCost": 94.31444462560306
+        },
+        {
+          "date": "2026-07-26",
+          "totalTokens": 7908103,
+          "totalCost": 10.687909587794353
+        },
+        {
+          "date": "2026-07-27",
+          "totalTokens": 124169086,
+          "totalCost": 167.81622150938873
+        },
+        {
+          "date": "2026-07-28",
+          "totalTokens": 471871419,
+          "totalCost": 637.7406899399548
+        },
+        {
+          "date": "2026-07-29",
+          "totalTokens": 321963400,
+          "totalCost": 435.1379477200623
+        },
+        {
+          "date": "2026-07-30",
+          "totalTokens": 442659939,
+          "totalCost": 598.2609743664901
+        },
+        {
+          "date": "2026-07-31",
+          "totalTokens": 451535407,
+          "totalCost": 610.2562910098573
+        },
+        {
+          "date": "2026-08-01",
+          "totalTokens": 434726885,
+          "totalCost": 587.5393431602336
+        },
+        {
+          "date": "2026-08-02",
+          "totalTokens": 325563839,
+          "totalCost": 440.00399037382755
+        },
+        {
+          "date": "2026-08-03",
+          "totalTokens": 206796188,
+          "totalCost": 279.48788229547887
+        },
+        {
+          "date": "2026-08-04",
+          "totalTokens": 205177784,
+          "totalCost": 277.30058710869076
+        },
+        {
+          "date": "2026-08-05",
+          "totalTokens": 118745919,
+          "totalCost": 160.48673698250408
+        },
+        {
+          "date": "2026-08-06",
+          "totalTokens": 280859894,
+          "totalCost": 379.5859960232568
+        },
+        {
+          "date": "2026-08-07",
+          "totalTokens": 114351152,
+          "totalCost": 154.54714915019815
+        },
+        {
+          "date": "2026-08-08",
+          "totalTokens": 94874864,
+          "totalCost": 128.22467898891622
+        },
+        {
+          "date": "2026-08-09",
+          "totalTokens": 270944549,
+          "totalCost": 366.1852713625147
+        },
+        {
+          "date": "2026-08-10",
+          "totalTokens": 955515022,
+          "totalCost": 1291.3916478977742
+        },
+        {
+          "date": "2026-08-11",
+          "totalTokens": 714166099,
+          "totalCost": 965.2052706925784
+        },
+        {
+          "date": "2026-08-12",
+          "totalTokens": 598830205,
+          "totalCost": 809.3272292331495
+        },
+        {
+          "date": "2026-08-13",
+          "totalTokens": 125477988,
+          "totalCost": 169.5852205013446
+        },
+        {
+          "date": "2026-08-14",
+          "totalTokens": 182487289,
+          "totalCost": 246.63407213508714
+        },
+        {
+          "date": "2026-08-15",
+          "totalTokens": 189768911,
+          "totalCost": 256.4752840652421
+        },
+        {
+          "date": "2026-08-16",
+          "totalTokens": 98988866,
+          "totalCost": 133.78480907574047
+        },
+        {
+          "date": "2026-08-17",
+          "totalTokens": 131136700,
+          "totalCost": 177.23304732395513
+        },
+        {
+          "date": "2026-08-18",
+          "totalTokens": 882003060,
+          "totalCost": 1192.039223747839
+        },
+        {
+          "date": "2026-08-19",
+          "totalTokens": 303359412,
+          "totalCost": 409.9944029639545
+        },
+        {
+          "date": "2026-08-20",
+          "totalTokens": 842878927,
+          "totalCost": 1139.1624217885271
+        },
+        {
+          "date": "2026-08-21",
+          "totalTokens": 802115847,
+          "totalCost": 1084.070560496378
+        },
+        {
+          "date": "2026-08-22",
+          "totalTokens": 149975982,
+          "totalCost": 202.6945951458489
+        },
+        {
+          "date": "2026-08-23",
+          "totalTokens": 225782160,
+          "totalCost": 305.14768366281
+        },
+        {
+          "date": "2026-08-24",
+          "totalTokens": 319136943,
+          "totalCost": 431.3179523469889
+        },
+        {
+          "date": "2026-08-25",
+          "totalTokens": 588463709,
+          "totalCost": 795.3167678127265
+        },
+        {
+          "date": "2026-08-26",
+          "totalTokens": 66955282,
+          "totalCost": 90.49098126836165
+        },
+        {
+          "date": "2026-08-27",
+          "totalTokens": 175616649,
+          "totalCost": 237.348308010583
+        },
+        {
+          "date": "2026-08-28",
+          "totalTokens": 141580667,
+          "totalCost": 191.34821186264514
+        },
+        {
+          "date": "2026-08-29",
+          "totalTokens": 70708083,
+          "totalCost": 95.56294325330094
+        },
+        {
+          "date": "2026-08-30",
+          "totalTokens": 59406205,
+          "totalCost": 80.28830024014316
+        },
+        {
+          "date": "2026-08-31",
+          "totalTokens": 87309598,
+          "totalCost": 118.00011830532185
+        },
+        {
+          "date": "2026-09-01",
+          "totalTokens": 325317351,
+          "totalCost": 439.67085846362403
+        },
+        {
+          "date": "2026-09-02",
+          "totalTokens": 332053880,
+          "totalCost": 448.77536973359037
+        },
+        {
+          "date": "2026-09-03",
+          "totalTokens": 221562730,
+          "totalCost": 299.4450661890584
+        },
+        {
+          "date": "2026-09-04",
+          "totalTokens": 531644585,
+          "totalCost": 718.5249430009258
+        },
+        {
+          "date": "2026-09-05",
+          "totalTokens": 154520615,
+          "totalCost": 208.83672893112038
+        },
+        {
+          "date": "2026-09-06",
+          "totalTokens": 179296608,
+          "totalCost": 242.3218230341974
+        },
+        {
+          "date": "2026-09-07",
+          "totalTokens": 298704497,
+          "totalCost": 403.70322154422996
+        },
+        {
+          "date": "2026-09-08",
+          "totalTokens": 342234901,
+          "totalCost": 462.53515914951424
+        },
+        {
+          "date": "2026-09-09",
+          "totalTokens": 202339991,
+          "totalCost": 273.46527097625346
+        },
+        {
+          "date": "2026-09-10",
+          "totalTokens": 403726708,
+          "totalCost": 545.6421790765561
+        },
+        {
+          "date": "2026-09-11",
+          "totalTokens": 340954379,
+          "totalCost": 460.80451611651614
+        },
+        {
+          "date": "2026-09-12",
+          "totalTokens": 102854557,
+          "totalCost": 139.00934344287634
+        },
+        {
+          "date": "2026-09-13",
+          "totalTokens": 127659896,
+          "totalCost": 172.5340990671505
+        },
+        {
+          "date": "2026-09-14",
+          "totalTokens": 224780676,
+          "totalCost": 303.7941643111244
+        },
+        {
+          "date": "2026-09-15",
+          "totalTokens": 313193404,
+          "totalCost": 423.2851779302255
+        },
+        {
+          "date": "2026-09-16",
+          "totalTokens": 380663730,
+          "totalCost": 514.4722482234438
+        },
+        {
+          "date": "2026-09-17",
+          "totalTokens": 444706729,
+          "totalCost": 601.0272391034568
+        },
+        {
+          "date": "2026-09-18",
+          "totalTokens": 139741192,
+          "totalCost": 188.86213618950228
+        },
+        {
+          "date": "2026-09-19",
+          "totalTokens": 228131845,
+          "totalCost": 308.3233151435578
+        },
+        {
+          "date": "2026-09-20",
+          "totalTokens": 136461517,
+          "totalCost": 184.4296104779189
+        },
+        {
+          "date": "2026-09-21",
+          "totalTokens": 153465754,
+          "totalCost": 207.41106983238453
+        },
+        {
+          "date": "2026-09-22",
+          "totalTokens": 118632971,
+          "totalCost": 160.33408621251257
+        },
+        {
+          "date": "2026-09-23",
+          "totalTokens": 64781531,
+          "totalCost": 87.55312699985029
+        },
+        {
+          "date": "2026-09-24",
+          "totalTokens": 71791793,
+          "totalCost": 97.02759217092235
+        },
+        {
+          "date": "2026-09-25",
+          "totalTokens": 108583781,
+          "totalCost": 146.7524681998783
+        },
+        {
+          "date": "2026-09-26",
+          "totalTokens": 456395626,
+          "totalCost": 616.8249435993444
+        },
+        {
+          "date": "2026-09-27",
+          "totalTokens": 472225605,
+          "totalCost": 638.2193771731967
+        },
+        {
+          "date": "2026-09-28",
+          "totalTokens": 212098484,
+          "totalCost": 286.65400800928455
+        },
+        {
+          "date": "2026-09-29",
+          "totalTokens": 126082731,
+          "totalCost": 170.40253895405715
+        },
+        {
+          "date": "2026-09-30",
+          "totalTokens": 119393360,
+          "totalCost": 161.36176236740755
+        },
+        {
+          "date": "2026-10-01",
+          "totalTokens": 120129346,
+          "totalCost": 162.35645753335095
+        },
+        {
+          "date": "2026-10-02",
+          "totalTokens": 157572527,
+          "totalCost": 212.96142982663284
+        },
+        {
+          "date": "2026-10-03",
+          "totalTokens": 252896778,
+          "totalCost": 341.79346150505376
+        },
+        {
+          "date": "2026-10-04",
+          "totalTokens": 216907525,
+          "totalCost": 293.1534928303593
+        },
+        {
+          "date": "2026-10-05",
+          "totalTokens": 221675457,
+          "totalCost": 299.59741827452103
+        },
+        {
+          "date": "2026-10-06",
+          "totalTokens": 354474487,
+          "totalCost": 479.07712737628543
+        },
+        {
+          "date": "2026-10-07",
+          "totalTokens": 181292088,
+          "totalCost": 245.0187416029429
+        },
+        {
+          "date": "2026-10-08",
+          "totalTokens": 326562764,
+          "totalCost": 441.35405120194116
+        },
+        {
+          "date": "2026-10-09",
+          "totalTokens": 180197116,
+          "totalCost": 243.53887193797186
+        },
+        {
+          "date": "2026-10-10",
+          "totalTokens": 124786635,
+          "totalCost": 168.65084744661195
+        },
+        {
+          "date": "2026-10-11",
+          "totalTokens": 89339338,
+          "totalCost": 120.74333973361252
+        },
+        {
+          "date": "2026-10-12",
+          "totalTokens": 115557933,
+          "totalCost": 156.1781302110503
+        },
+        {
+          "date": "2026-10-13",
+          "totalTokens": 128260705,
+          "totalCost": 173.3461006649462
+        },
+        {
+          "date": "2026-10-14",
+          "totalTokens": 229607384,
+          "totalCost": 310.3175263248316
+        },
+        {
+          "date": "2026-10-15",
+          "totalTokens": 223814056,
+          "totalCost": 302.48776413326203
+        },
+        {
+          "date": "2026-10-16",
+          "totalTokens": 185382196,
+          "totalCost": 250.5465786212916
+        },
+        {
+          "date": "2026-10-17",
+          "totalTokens": 166488894,
+          "totalCost": 225.01202202903497
+        },
+        {
+          "date": "2026-10-18",
+          "totalTokens": 149460651,
+          "totalCost": 201.99811823655884
+        },
+        {
+          "date": "2026-10-19",
+          "totalTokens": 403346481,
+          "totalCost": 545.1282970749132
+        },
+        {
+          "date": "2026-10-20",
+          "totalTokens": 1706015829,
+          "totalCost": 2305.7037744321274
+        },
+        {
+          "date": "2026-10-21",
+          "totalTokens": 2329066646,
+          "totalCost": 3147.765492735165
+        },
+        {
+          "date": "2026-10-22",
+          "totalTokens": 129551433,
+          "totalCost": 175.0905372468211
+        },
+        {
+          "date": "2026-10-23",
+          "totalTokens": 96940209,
+          "totalCost": 131.01602106268575
+        },
+        {
+          "date": "2026-10-24",
+          "totalTokens": 819302827,
+          "totalCost": 1107.2989995198998
+        },
+        {
+          "date": "2026-10-25",
+          "totalTokens": 1883473027,
+          "totalCost": 2545.539609641573
+        },
+        {
+          "date": "2026-10-26",
+          "totalTokens": 540987158,
+          "totalCost": 731.1515584536289
+        },
+        {
+          "date": "2026-10-27",
+          "totalTokens": 277000791,
+          "totalCost": 374.3703654284118
+        },
+        {
+          "date": "2026-10-28",
+          "totalTokens": 302850741,
+          "totalCost": 409.30692713594203
+        },
+        {
+          "date": "2026-10-29",
+          "totalTokens": 172088190,
+          "totalCost": 232.57954731332865
+        },
+        {
+          "date": "2026-10-30",
+          "totalTokens": 143009828,
+          "totalCost": 193.2797425412923
+        },
+        {
+          "date": "2026-10-31",
+          "totalTokens": 190478980,
+          "totalCost": 257.434952050484
+        },
+        {
+          "date": "2026-11-01",
+          "totalTokens": 174187859,
+          "totalCost": 235.4172787435205
+        },
+        {
+          "date": "2026-11-02",
+          "totalTokens": 300112965,
+          "totalCost": 405.60678534977234
+        },
+        {
+          "date": "2026-11-03",
+          "totalTokens": 165517848,
+          "totalCost": 223.69964005151274
+        },
+        {
+          "date": "2026-11-04",
+          "totalTokens": 193625096,
+          "totalCost": 261.686970943095
+        },
+        {
+          "date": "2026-11-05",
+          "totalTokens": 102003857,
+          "totalCost": 137.85961073373778
+        },
+        {
+          "date": "2026-11-06",
+          "totalTokens": 170296846,
+          "totalCost": 230.15852134633784
+        },
+        {
+          "date": "2026-11-07",
+          "totalTokens": 69518541,
+          "totalCost": 93.95526093721526
+        },
+        {
+          "date": "2026-11-08",
+          "totalTokens": 80753298,
+          "totalCost": 109.13918899895646
+        },
+        {
+          "date": "2026-11-09",
+          "totalTokens": 97871614,
+          "totalCost": 132.2748276854143
+        },
+        {
+          "date": "2026-11-10",
+          "totalTokens": 163027781,
+          "totalCost": 220.33428037378093
+        },
+        {
+          "date": "2026-11-11",
+          "totalTokens": 265584438,
+          "totalCost": 358.9410078838344
+        },
+        {
+          "date": "2026-11-12",
+          "totalTokens": 64344234,
+          "totalCost": 86.96211411104323
+        },
+        {
+          "date": "2026-11-13",
+          "totalTokens": 128406874,
+          "totalCost": 173.54365007174303
+        },
+        {
+          "date": "2026-11-14",
+          "totalTokens": 68934764,
+          "totalCost": 93.166278320849
+        },
+        {
+          "date": "2026-11-15",
+          "totalTokens": 158816881,
+          "totalCost": 214.64319131193596
+        },
+        {
+          "date": "2026-11-16",
+          "totalTokens": 301720885,
+          "totalCost": 407.7799112668737
+        },
+        {
+          "date": "2026-11-17",
+          "totalTokens": 153819308,
+          "totalCost": 207.88890290896472
+        },
+        {
+          "date": "2026-11-18",
+          "totalTokens": 189316209,
+          "totalCost": 255.86345110780417
+        },
+        {
+          "date": "2026-11-19",
+          "totalTokens": 159402293,
+          "totalCost": 215.43438365321043
+        },
+        {
+          "date": "2026-11-20",
+          "totalTokens": 204338237,
+          "totalCost": 276.16592783190794
+        },
+        {
+          "date": "2026-11-21",
+          "totalTokens": 88560980,
+          "totalCost": 119.69137822894618
+        },
+        {
+          "date": "2026-11-22",
+          "totalTokens": 112261751,
+          "totalCost": 151.72329506273277
+        },
+        {
+          "date": "2026-11-23",
+          "totalTokens": 227171124,
+          "totalCost": 307.0248875450433
+        },
+        {
+          "date": "2026-11-24",
+          "totalTokens": 99384579,
+          "totalCost": 134.31962061862438
+        },
+        {
+          "date": "2026-11-25",
+          "totalTokens": 459298409,
+          "totalCost": 620.748094607492
+        },
+        {
+          "date": "2026-11-26",
+          "totalTokens": 850417780,
+          "totalCost": 1149.351284940622
+        },
+        {
+          "date": "2026-11-27",
+          "totalTokens": 148336975,
+          "totalCost": 200.47945472218953
+        },
+        {
+          "date": "2026-11-28",
+          "totalTokens": 108792280,
+          "totalCost": 147.03425745592943
+        },
+        {
+          "date": "2026-11-29",
+          "totalTokens": 931840507,
+          "totalCost": 1259.3952164078353
+        }
+      ]
     },
-    "note": "No input/output/cache, model, or speed breakdown is returned by account/usage/read. This historical average is an assumption applied uniformly to all account tokens. Edit usdPerMillionTokens to change it.",
-    "type": "estimated-api-equivalent",
-    "formula": "tokens / 1,000,000 × usdPerMillionTokens"
+    "claudeCode": {
+      "source": "Claude Code saved records",
+      "scope": "recorded-this-mac",
+      "generatedAt": "2026-11-30T18:50:55.464Z",
+      "coverage": "Available Claude Code records from this Mac, including subagents; duplicate requests counted once.",
+      "pricing": {
+        "checkedAt": "2026-11-30",
+        "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "kind": "API token equivalent; excludes subscription and tool fees",
+        "rates": {
+          "claude-fable-5-2": [
+            8,
+            40,
+            10,
+            16,
+            0.2
+          ],
+          "claude-opus-5-5": [
+            4,
+            20,
+            5,
+            8,
+            0.2
+          ],
+          "claude-sonnet-5-5": [
+            2,
+            10,
+            2.5,
+            4,
+            0.1
+          ],
+          "claude-haiku-5-5": [
+            0.1,
+            0.5,
+            0.125,
+            0.2,
+            0.01
+          ]
+        }
+      },
+      "totals": {
+        "totalTokens": 2247840092,
+        "knownCost": 1357.6331558650022,
+        "unpricedTokens": 0,
+        "requests": 5787,
+        "input_tokens": 12050,
+        "output_tokens": 13319058,
+        "cache_creation_input_tokens": 42810769,
+        "cache_read_input_tokens": 2191698215,
+        "totalCost": 1357.6331558650022
+      },
+      "models": [
+        {
+          "model": "claude-opus-5-5",
+          "totalTokens": 866428828,
+          "knownCost": 314.9112358000002,
+          "unpricedTokens": 0,
+          "requests": 2303,
+          "input_tokens": 4870,
+          "output_tokens": 3293785,
+          "cache_creation_input_tokens": 10282639,
+          "cache_read_input_tokens": 852847534,
+          "totalCost": 314.9112358000002
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "totalTokens": 840487,
+          "knownCost": 0.25155046500000006,
+          "unpricedTokens": 0,
+          "requests": 24,
+          "input_tokens": 52,
+          "output_tokens": 123417,
+          "cache_creation_input_tokens": 277415,
+          "cache_read_input_tokens": 439603,
+          "totalCost": 0.25155046500000006
+        },
+        {
+          "model": "claude-fable-5-2",
+          "totalTokens": 1380570777,
+          "knownCost": 1042.4703695999992,
+          "unpricedTokens": 0,
+          "requests": 3460,
+          "input_tokens": 7128,
+          "output_tokens": 9901856,
+          "cache_creation_input_tokens": 32250715,
+          "cache_read_input_tokens": 1338411078,
+          "totalCost": 1042.4703695999992
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-10-25",
+          "totalTokens": 478979684,
+          "knownCost": 159.55690699999988,
+          "unpricedTokens": 0,
+          "requests": 971,
+          "input_tokens": 2138,
+          "output_tokens": 1000721,
+          "cache_creation_input_tokens": 5633150,
+          "cache_read_input_tokens": 472343675,
+          "totalCost": 159.55690699999988
+        },
+        {
+          "date": "2026-11-25",
+          "totalTokens": 240651875,
+          "knownCost": 132.2687084000001,
+          "unpricedTokens": 0,
+          "requests": 597,
+          "input_tokens": 1220,
+          "output_tokens": 1536025,
+          "cache_creation_input_tokens": 3077083,
+          "cache_read_input_tokens": 236037547,
+          "totalCost": 132.2687084000001
+        },
+        {
+          "date": "2026-11-26",
+          "totalTokens": 765822686,
+          "knownCost": 531.3867318149998,
+          "unpricedTokens": 0,
+          "requests": 2307,
+          "input_tokens": 4688,
+          "output_tokens": 5703602,
+          "cache_creation_input_tokens": 15994518,
+          "cache_read_input_tokens": 744119878,
+          "totalCost": 531.3867318149998
+        },
+        {
+          "date": "2026-11-27",
+          "totalTokens": 398233537,
+          "knownCost": 248.6807828499998,
+          "unpricedTokens": 0,
+          "requests": 1053,
+          "input_tokens": 2178,
+          "output_tokens": 2309731,
+          "cache_creation_input_tokens": 9147792,
+          "cache_read_input_tokens": 386773836,
+          "totalCost": 248.6807828499998
+        },
+        {
+          "date": "2026-11-28",
+          "totalTokens": 176005331,
+          "knownCost": 135.40587880000004,
+          "unpricedTokens": 0,
+          "requests": 427,
+          "input_tokens": 930,
+          "output_tokens": 1364646,
+          "cache_creation_input_tokens": 3752791,
+          "cache_read_input_tokens": 170886964,
+          "totalCost": 135.40587880000004
+        },
+        {
+          "date": "2026-11-29",
+          "totalTokens": 188146979,
+          "knownCost": 150.33414699999977,
+          "unpricedTokens": 0,
+          "requests": 432,
+          "input_tokens": 896,
+          "output_tokens": 1404333,
+          "cache_creation_input_tokens": 5205435,
+          "cache_read_input_tokens": 181536315,
+          "totalCost": 150.33414699999977
+        }
+      ],
+      "range": {
+        "startDate": "2026-10-25",
+        "endDate": "2026-11-29"
+      }
+    }
+  },
+  "dailyCoverage": {
+    "totalTokens": 47792840042,
+    "available": true,
+    "lifetimeMinusDailyTokens": 0
   },
   "range": {
     "startDate": "2025-12-08",
-    "endDate": "2026-11-28"
-  },
-  "totals": {
-    "totalTokens": 44613159443,
-    "totalCost": 60295.296426037676
-  },
-  "summary": {
-    "lifetimeTokens": 44613159443,
-    "peakDailyTokens": 2329066646,
-    "longestRunningTurnSec": 397549,
-    "currentStreakDays": 150,
-    "longestStreakDays": 150
-  },
-  "dailyCoverage": {
-    "available": true,
-    "totalTokens": 44613159443,
-    "lifetimeMinusDailyTokens": 0,
-    "note": "Daily buckets are the history returned by OpenAI and can differ from the lifetime counter. No missing tokens are assigned to invented dates."
+    "endDate": "2026-11-29"
   },
   "daily": [
     {
       "date": "2025-12-08",
       "totalTokens": 1106491,
-      "totalCost": 1.495437751342915
+      "totalCost": 1.495437751342915,
+      "sources": {
+        "codex": 1106491
+      }
     },
     {
       "date": "2026-01-07",
       "totalTokens": 1840073,
-      "totalCost": 2.486883878338651
+      "totalCost": 2.486883878338651,
+      "sources": {
+        "codex": 1840073
+      }
     },
     {
       "date": "2026-01-09",
       "totalTokens": 474543,
-      "totalCost": 0.6413513682763989
+      "totalCost": 0.6413513682763989,
+      "sources": {
+        "codex": 474543
+      }
     },
     {
       "date": "2026-01-10",
       "totalTokens": 30871627,
-      "totalCost": 41.723426996855125
+      "totalCost": 41.723426996855125,
+      "sources": {
+        "codex": 30871627
+      }
     },
     {
       "date": "2026-01-11",
       "totalTokens": 6302170,
-      "totalCost": 8.517469128425608
+      "totalCost": 8.517469128425608,
+      "sources": {
+        "codex": 6302170
+      }
     },
     {
       "date": "2026-01-12",
       "totalTokens": 18539719,
-      "totalCost": 25.05668432177896
+      "totalCost": 25.05668432177896,
+      "sources": {
+        "codex": 18539719
+      }
     },
     {
       "date": "2026-01-13",
       "totalTokens": 514705,
-      "totalCost": 0.6956308617105381
+      "totalCost": 0.6956308617105381,
+      "sources": {
+        "codex": 514705
+      }
     },
     {
       "date": "2026-01-14",
       "totalTokens": 10338415,
-      "totalCost": 13.972509564063207
+      "totalCost": 13.972509564063207,
+      "sources": {
+        "codex": 10338415
+      }
     },
     {
       "date": "2026-01-15",
       "totalTokens": 1836699,
-      "totalCost": 2.4823238710968107
+      "totalCost": 2.4823238710968107,
+      "sources": {
+        "codex": 1836699
+      }
     },
     {
       "date": "2026-01-16",
       "totalTokens": 311626,
-      "totalCost": 0.42116680994241007
+      "totalCost": 0.42116680994241007,
+      "sources": {
+        "codex": 311626
+      }
     },
     {
       "date": "2026-01-21",
       "totalTokens": 67967,
-      "totalCost": 0.09185833201130773
+      "totalCost": 0.09185833201130773,
+      "sources": {
+        "codex": 67967
+      }
     },
     {
       "date": "2026-01-23",
       "totalTokens": 22051720,
-      "totalCost": 29.803201806470714
+      "totalCost": 29.803201806470714,
+      "sources": {
+        "codex": 22051720
+      }
     },
     {
       "date": "2026-01-24",
       "totalTokens": 11248381,
-      "totalCost": 15.202341084462839
+      "totalCost": 15.202341084462839,
+      "sources": {
+        "codex": 11248381
+      }
     },
     {
       "date": "2026-01-26",
       "totalTokens": 13841994,
-      "totalCost": 18.707644600328535
+      "totalCost": 18.707644600328535,
+      "sources": {
+        "codex": 13841994
+      }
     },
     {
       "date": "2026-01-27",
       "totalTokens": 9294813,
-      "totalCost": 12.56206715813585
+      "totalCost": 12.56206715813585,
+      "sources": {
+        "codex": 9294813
+      }
     },
     {
       "date": "2026-01-28",
       "totalTokens": 4255347,
-      "totalCost": 5.751159791506502
+      "totalCost": 5.751159791506502,
+      "sources": {
+        "codex": 4255347
+      }
     },
     {
       "date": "2026-01-29",
       "totalTokens": 1580187,
-      "totalCost": 2.1356443875108853
+      "totalCost": 2.1356443875108853,
+      "sources": {
+        "codex": 1580187
+      }
     },
     {
       "date": "2026-02-07",
       "totalTokens": 6204297,
-      "totalCost": 8.385192427542199
+      "totalCost": 8.385192427542199,
+      "sources": {
+        "codex": 6204297
+      }
     },
     {
       "date": "2026-02-08",
       "totalTokens": 20497894,
-      "totalCost": 27.703184671746477
+      "totalCost": 27.703184671746477,
+      "sources": {
+        "codex": 20497894
+      }
     },
     {
       "date": "2026-02-09",
       "totalTokens": 29798097,
-      "totalCost": 40.27253648875414
+      "totalCost": 40.27253648875414,
+      "sources": {
+        "codex": 29798097
+      }
     },
     {
       "date": "2026-02-10",
       "totalTokens": 11347569,
-      "totalCost": 15.33639502586878
+      "totalCost": 15.33639502586878,
+      "sources": {
+        "codex": 11347569
+      }
     },
     {
       "date": "2026-02-11",
       "totalTokens": 39384,
-      "totalCost": 0.05322801577137941
+      "totalCost": 0.05322801577137941,
+      "sources": {
+        "codex": 39384
+      }
     },
     {
       "date": "2026-02-12",
       "totalTokens": 359873,
-      "totalCost": 0.4863732916842784
+      "totalCost": 0.4863732916842784,
+      "sources": {
+        "codex": 359873
+      }
     },
     {
       "date": "2026-02-13",
       "totalTokens": 2967699,
-      "totalCost": 4.010885871844071
+      "totalCost": 4.010885871844071,
+      "sources": {
+        "codex": 2967699
+      }
     },
     {
       "date": "2026-02-14",
       "totalTokens": 398476,
-      "totalCost": 0.5385457752517819
+      "totalCost": 0.5385457752517819,
+      "sources": {
+        "codex": 398476
+      }
     },
     {
       "date": "2026-02-15",
       "totalTokens": 4789525,
-      "totalCost": 6.473108679601259
+      "totalCost": 6.473108679601259,
+      "sources": {
+        "codex": 4789525
+      }
     },
     {
       "date": "2026-02-16",
       "totalTokens": 816721,
-      "totalCost": 1.1038096249445652
+      "totalCost": 1.1038096249445652,
+      "sources": {
+        "codex": 816721
+      }
     },
     {
       "date": "2026-02-17",
       "totalTokens": 2995702,
-      "totalCost": 4.048732310134898
+      "totalCost": 4.048732310134898,
+      "sources": {
+        "codex": 2995702
+      }
     },
     {
       "date": "2026-02-18",
       "totalTokens": 7333804,
-      "totalCost": 9.911736618327375
+      "totalCost": 9.911736618327375,
+      "sources": {
+        "codex": 7333804
+      }
     },
     {
       "date": "2026-02-19",
       "totalTokens": 1571453,
-      "totalCost": 2.123840266808386
+      "totalCost": 2.123840266808386,
+      "sources": {
+        "codex": 1571453
+      }
     },
     {
       "date": "2026-02-20",
       "totalTokens": 1443145,
-      "totalCost": 1.9504302463027454
+      "totalCost": 1.9504302463027454,
+      "sources": {
+        "codex": 1443145
+      }
     },
     {
       "date": "2026-02-21",
       "totalTokens": 2422359,
-      "totalCost": 3.273851387770233
+      "totalCost": 3.273851387770233,
+      "sources": {
+        "codex": 2422359
+      }
     },
     {
       "date": "2026-02-24",
       "totalTokens": 8993417,
-      "totalCost": 12.15472633339914
+      "totalCost": 12.15472633339914,
+      "sources": {
+        "codex": 8993417
+      }
     },
     {
       "date": "2026-02-25",
       "totalTokens": 10900555,
-      "totalCost": 14.732249478386874
+      "totalCost": 14.732249478386874,
+      "sources": {
+        "codex": 10900555
+      }
     },
     {
       "date": "2026-02-26",
       "totalTokens": 7537533,
-      "totalCost": 10.187079154003978
+      "totalCost": 10.187079154003978,
+      "sources": {
+        "codex": 7537533
+      }
     },
     {
       "date": "2026-02-27",
       "totalTokens": 366335,
-      "totalCost": 0.4951067732482296
+      "totalCost": 0.4951067732482296,
+      "sources": {
+        "codex": 366335
+      }
     },
     {
       "date": "2026-02-28",
       "totalTokens": 8860762,
-      "totalCost": 11.975441282816353
+      "totalCost": 11.975441282816353,
+      "sources": {
+        "codex": 8860762
+      }
     },
     {
       "date": "2026-03-01",
       "totalTokens": 8629638,
-      "totalCost": 11.663074029181775
+      "totalCost": 11.663074029181775,
+      "sources": {
+        "codex": 8629638
+      }
     },
     {
       "date": "2026-03-02",
       "totalTokens": 972419,
-      "totalCost": 1.3142376058396554
+      "totalCost": 1.3142376058396554,
+      "sources": {
+        "codex": 972419
+      }
     },
     {
       "date": "2026-03-03",
       "totalTokens": 17718320,
-      "totalCost": 23.946552315720776
+      "totalCost": 23.946552315720776,
+      "sources": {
+        "codex": 17718320
+      }
     },
     {
       "date": "2026-03-04",
       "totalTokens": 3441951,
-      "totalCost": 4.651843949632214
+      "totalCost": 4.651843949632214,
+      "sources": {
+        "codex": 3441951
+      }
     },
     {
       "date": "2026-03-05",
       "totalTokens": 5536090,
-      "totalCost": 7.482101509033511
+      "totalCost": 7.482101509033511,
+      "sources": {
+        "codex": 5536090
+      }
     },
     {
       "date": "2026-03-06",
       "totalTokens": 4294099,
-      "totalCost": 5.803533650616101
+      "totalCost": 5.803533650616101,
+      "sources": {
+        "codex": 4294099
+      }
     },
     {
       "date": "2026-03-07",
       "totalTokens": 21602,
-      "totalCost": 0.02919539906290214
+      "totalCost": 0.02919539906290214,
+      "sources": {
+        "codex": 21602
+      }
     },
     {
       "date": "2026-03-08",
       "totalTokens": 5175430,
-      "totalCost": 6.994664576063125
+      "totalCost": 6.994664576063125,
+      "sources": {
+        "codex": 5175430
+      }
     },
     {
       "date": "2026-03-09",
       "totalTokens": 16141294,
-      "totalCost": 21.815180063032493
+      "totalCost": 21.815180063032493,
+      "sources": {
+        "codex": 16141294
+      }
     },
     {
       "date": "2026-03-10",
       "totalTokens": 6282367,
-      "totalCost": 8.490705102518625
+      "totalCost": 8.490705102518625,
+      "sources": {
+        "codex": 6282367
+      }
     },
     {
       "date": "2026-03-11",
       "totalTokens": 11933097,
-      "totalCost": 16.127744142733096
+      "totalCost": 16.127744142733096,
+      "sources": {
+        "codex": 11933097
+      }
     },
     {
       "date": "2026-03-12",
       "totalTokens": 21606780,
-      "totalCost": 29.201859298413698
+      "totalCost": 29.201859298413698,
+      "sources": {
+        "codex": 21606780
+      }
     },
     {
       "date": "2026-03-13",
       "totalTokens": 6965600,
-      "totalCost": 9.414103865963853
+      "totalCost": 9.414103865963853,
+      "sources": {
+        "codex": 6965600
+      }
     },
     {
       "date": "2026-03-14",
       "totalTokens": 59089,
-      "totalCost": 0.07985959333523862
+      "totalCost": 0.07985959333523862,
+      "sources": {
+        "codex": 59089
+      }
     },
     {
       "date": "2026-03-15",
       "totalTokens": 7667252,
-      "totalCost": 10.362396160347865
+      "totalCost": 10.362396160347865,
+      "sources": {
+        "codex": 7667252
+      }
     },
     {
       "date": "2026-03-16",
       "totalTokens": 4352091,
-      "totalCost": 5.881910633416574
+      "totalCost": 5.881910633416574,
+      "sources": {
+        "codex": 4352091
+      }
     },
     {
       "date": "2026-03-17",
       "totalTokens": 4437504,
-      "totalCost": 5.997347473531362
+      "totalCost": 5.997347473531362,
+      "sources": {
+        "codex": 4437504
+      }
     },
     {
       "date": "2026-03-18",
       "totalTokens": 6766984,
-      "totalCost": 9.145671619862688
+      "totalCost": 9.145671619862688,
+      "sources": {
+        "codex": 6766984
+      }
     },
     {
       "date": "2026-03-19",
       "totalTokens": 347461,
-      "totalCost": 0.4695983035735136
+      "totalCost": 0.4695983035735136,
+      "sources": {
+        "codex": 347461
+      }
     },
     {
       "date": "2026-03-20",
       "totalTokens": 4877497,
-      "totalCost": 6.592004043288029
+      "totalCost": 6.592004043288029,
+      "sources": {
+        "codex": 4877497
+      }
     },
     {
       "date": "2026-03-21",
       "totalTokens": 769887,
-      "totalCost": 1.040512832068352
+      "totalCost": 1.040512832068352,
+      "sources": {
+        "codex": 769887
+      }
     },
     {
       "date": "2026-03-22",
       "totalTokens": 11567837,
-      "totalCost": 15.634090246718115
+      "totalCost": 15.634090246718115,
+      "sources": {
+        "codex": 11567837
+      }
     },
     {
       "date": "2026-03-23",
       "totalTokens": 21022337,
-      "totalCost": 28.411976573919684
+      "totalCost": 28.411976573919684,
+      "sources": {
+        "codex": 21022337
+      }
     },
     {
       "date": "2026-03-24",
       "totalTokens": 17356295,
-      "totalCost": 23.457270566542594
+      "totalCost": 23.457270566542594,
+      "sources": {
+        "codex": 17356295
+      }
     },
     {
       "date": "2026-03-25",
       "totalTokens": 66631830,
-      "totalCost": 90.05383145733981
+      "totalCost": 90.05383145733981,
+      "sources": {
+        "codex": 66631830
+      }
     },
     {
       "date": "2026-03-26",
       "totalTokens": 44012417,
-      "totalCost": 59.483384780939645
+      "totalCost": 59.483384780939645,
+      "sources": {
+        "codex": 44012417
+      }
     },
     {
       "date": "2026-03-28",
       "totalTokens": 5036203,
-      "totalCost": 6.806497377408803
+      "totalCost": 6.806497377408803,
+      "sources": {
+        "codex": 5036203
+      }
     },
     {
       "date": "2026-03-29",
       "totalTokens": 39322986,
-      "totalCost": 53.145554514161375
+      "totalCost": 53.145554514161375,
+      "sources": {
+        "codex": 39322986
+      }
     },
     {
       "date": "2026-03-30",
       "totalTokens": 38061831,
-      "totalCost": 51.441086247094695
+      "totalCost": 51.441086247094695,
+      "sources": {
+        "codex": 38061831
+      }
     },
     {
       "date": "2026-03-31",
       "totalTokens": 24295507,
-      "totalCost": 32.83571068884976
+      "totalCost": 32.83571068884976,
+      "sources": {
+        "codex": 24295507
+      }
     },
     {
       "date": "2026-04-01",
       "totalTokens": 22336656,
-      "totalCost": 30.18829671561742
+      "totalCost": 30.18829671561742,
+      "sources": {
+        "codex": 22336656
+      }
     },
     {
       "date": "2026-04-02",
       "totalTokens": 10504380,
-      "totalCost": 14.196813536171094
+      "totalCost": 14.196813536171094,
+      "sources": {
+        "codex": 10504380
+      }
     },
     {
       "date": "2026-04-03",
       "totalTokens": 26886316,
-      "totalCost": 36.33722456028566
+      "totalCost": 36.33722456028566,
+      "sources": {
+        "codex": 26886316
+      }
     },
     {
       "date": "2026-04-04",
       "totalTokens": 11930972,
-      "totalCost": 16.124872176109236
+      "totalCost": 16.124872176109236,
+      "sources": {
+        "codex": 11930972
+      }
     },
     {
       "date": "2026-04-05",
       "totalTokens": 30629837,
-      "totalCost": 41.396644498039315
+      "totalCost": 41.396644498039315,
+      "sources": {
+        "codex": 30629837
+      }
     },
     {
       "date": "2026-04-06",
       "totalTokens": 85574719,
-      "totalCost": 115.65540555970345
+      "totalCost": 115.65540555970345,
+      "sources": {
+        "codex": 85574719
+      }
     },
     {
       "date": "2026-04-07",
       "totalTokens": 8095981,
-      "totalCost": 10.941829279727504
+      "totalCost": 10.941829279727504,
+      "sources": {
+        "codex": 8095981
+      }
     },
     {
       "date": "2026-04-09",
       "totalTokens": 880637,
-      "totalCost": 1.1901929749355131
+      "totalCost": 1.1901929749355131,
+      "sources": {
+        "codex": 880637
+      }
     },
     {
       "date": "2026-04-11",
       "totalTokens": 4697605,
-      "totalCost": 6.348877539805778
+      "totalCost": 6.348877539805778,
+      "sources": {
+        "codex": 4697605
+      }
     },
     {
       "date": "2026-04-13",
       "totalTokens": 6144111,
-      "totalCost": 8.303850223672194
+      "totalCost": 8.303850223672194,
+      "sources": {
+        "codex": 6144111
+      }
     },
     {
       "date": "2026-04-17",
       "totalTokens": 2107339,
-      "totalCost": 2.848097540311876
+      "totalCost": 2.848097540311876,
+      "sources": {
+        "codex": 2107339
+      }
     },
     {
       "date": "2026-04-18",
       "totalTokens": 426381749,
-      "totalCost": 576.2607774832504
+      "totalCost": 576.2607774832504,
+      "sources": {
+        "codex": 426381749
+      }
     },
     {
       "date": "2026-04-19",
       "totalTokens": 406409442,
-      "totalCost": 549.2679308453561
+      "totalCost": 549.2679308453561,
+      "sources": {
+        "codex": 406409442
+      }
     },
     {
       "date": "2026-04-20",
       "totalTokens": 91953151,
-      "totalCost": 124.27594382632623
+      "totalCost": 124.27594382632623,
+      "sources": {
+        "codex": 91953151
+      }
     },
     {
       "date": "2026-04-21",
       "totalTokens": 3893972,
-      "totalCost": 5.262756526236792
+      "totalCost": 5.262756526236792,
+      "sources": {
+        "codex": 3893972
+      }
     },
     {
       "date": "2026-04-23",
       "totalTokens": 7947004,
-      "totalCost": 10.74048482244605
+      "totalCost": 10.74048482244605,
+      "sources": {
+        "codex": 7947004
+      }
     },
     {
       "date": "2026-04-24",
       "totalTokens": 5875419,
-      "totalCost": 7.940709303155145
+      "totalCost": 7.940709303155145,
+      "sources": {
+        "codex": 5875419
+      }
     },
     {
       "date": "2026-04-29",
       "totalTokens": 2209260,
-      "totalCost": 2.9858451686745293
+      "totalCost": 2.9858451686745293,
+      "sources": {
+        "codex": 2209260
+      }
     },
     {
       "date": "2026-05-14",
       "totalTokens": 1307450,
-      "totalCost": 1.767036594055708
+      "totalCost": 1.767036594055708,
+      "sources": {
+        "codex": 1307450
+      }
     },
     {
       "date": "2026-05-15",
       "totalTokens": 8250753,
-      "totalCost": 11.151005758931442
+      "totalCost": 11.151005758931442,
+      "sources": {
+        "codex": 8250753
+      }
     },
     {
       "date": "2026-05-16",
       "totalTokens": 5523111,
-      "totalCost": 7.464560212651815
+      "totalCost": 7.464560212651815,
+      "sources": {
+        "codex": 5523111
+      }
     },
     {
       "date": "2026-05-18",
       "totalTokens": 5932863,
-      "totalCost": 8.018345656445089
+      "totalCost": 8.018345656445089,
+      "sources": {
+        "codex": 5932863
+      }
     },
     {
       "date": "2026-05-19",
       "totalTokens": 4107307,
-      "totalCost": 5.5510817025669565
+      "totalCost": 5.5510817025669565,
+      "sources": {
+        "codex": 4107307
+      }
     },
     {
       "date": "2026-05-20",
       "totalTokens": 1004313,
-      "totalCost": 1.357342783957987
+      "totalCost": 1.357342783957987,
+      "sources": {
+        "codex": 1004313
+      }
     },
     {
       "date": "2026-05-21",
       "totalTokens": 2556327,
-      "totalCost": 3.4549109758481364
+      "totalCost": 3.4549109758481364,
+      "sources": {
+        "codex": 2556327
+      }
     },
     {
       "date": "2026-06-05",
       "totalTokens": 240276890,
-      "totalCost": 324.7375099131118
+      "totalCost": 324.7375099131118,
+      "sources": {
+        "codex": 240276890
+      }
     },
     {
       "date": "2026-06-06",
       "totalTokens": 57941407,
-      "totalCost": 78.30860566757853
+      "totalCost": 78.30860566757853,
+      "sources": {
+        "codex": 57941407
+      }
     },
     {
       "date": "2026-06-07",
       "totalTokens": 5419834,
-      "totalCost": 7.324979931704711
+      "totalCost": 7.324979931704711,
+      "sources": {
+        "codex": 5419834
+      }
     },
     {
       "date": "2026-06-08",
       "totalTokens": 397175,
-      "totalCost": 0.5367874559211258
+      "totalCost": 0.5367874559211258,
+      "sources": {
+        "codex": 397175
+      }
     },
     {
       "date": "2026-06-09",
       "totalTokens": 12077052,
-      "totalCost": 16.3223012981863
+      "totalCost": 16.3223012981863,
+      "sources": {
+        "codex": 12077052
+      }
     },
     {
       "date": "2026-06-10",
       "totalTokens": 3500525,
-      "totalCost": 4.731007513409199
+      "totalCost": 4.731007513409199,
+      "sources": {
+        "codex": 3500525
+      }
     },
     {
       "date": "2026-06-11",
       "totalTokens": 2776563,
-      "totalCost": 3.7525629482588996
+      "totalCost": 3.7525629482588996,
+      "sources": {
+        "codex": 2776563
+      }
     },
     {
       "date": "2026-06-12",
       "totalTokens": 84866488,
-      "totalCost": 114.69822165665197
+      "totalCost": 114.69822165665197,
+      "sources": {
+        "codex": 84866488
+      }
     },
     {
       "date": "2026-06-13",
       "totalTokens": 45679382,
-      "totalCost": 61.73631082477311
+      "totalCost": 61.73631082477311,
+      "sources": {
+        "codex": 45679382
+      }
     },
     {
       "date": "2026-06-14",
       "totalTokens": 52520135,
-      "totalCost": 70.98168225916554
+      "totalCost": 70.98168225916554,
+      "sources": {
+        "codex": 52520135
+      }
     },
     {
       "date": "2026-06-15",
       "totalTokens": 12221271,
-      "totalCost": 16.517215253257714
+      "totalCost": 16.517215253257714,
+      "sources": {
+        "codex": 12221271
+      }
     },
     {
       "date": "2026-06-16",
       "totalTokens": 5920479,
-      "totalCost": 8.001608510718073
+      "totalCost": 8.001608510718073,
+      "sources": {
+        "codex": 5920479
+      }
     },
     {
       "date": "2026-06-17",
       "totalTokens": 22128881,
-      "totalCost": 29.90748595548898
+      "totalCost": 29.90748595548898,
+      "sources": {
+        "codex": 22128881
+      }
     },
     {
       "date": "2026-06-18",
       "totalTokens": 13514919,
-      "totalCost": 18.265598255152224
+      "totalCost": 18.265598255152224,
+      "sources": {
+        "codex": 13514919
+      }
     },
     {
       "date": "2026-06-19",
       "totalTokens": 45438227,
-      "totalCost": 61.4103865371602
+      "totalCost": 61.4103865371602,
+      "sources": {
+        "codex": 45438227
+      }
     },
     {
       "date": "2026-06-20",
       "totalTokens": 88150129,
-      "totalCost": 119.13610747159073
+      "totalCost": 119.13610747159073,
+      "sources": {
+        "codex": 88150129
+      }
     },
     {
       "date": "2026-06-21",
       "totalTokens": 171837569,
-      "totalCost": 232.24082959698092
+      "totalCost": 232.24082959698092,
+      "sources": {
+        "codex": 171837569
+      }
     },
     {
       "date": "2026-06-22",
       "totalTokens": 74996499,
-      "totalCost": 101.35879625152955
+      "totalCost": 101.35879625152955,
+      "sources": {
+        "codex": 74996499
+      }
     },
     {
       "date": "2026-06-23",
       "totalTokens": 31099056,
-      "totalCost": 42.03080040734845
+      "totalCost": 42.03080040734845,
+      "sources": {
+        "codex": 31099056
+      }
     },
     {
       "date": "2026-06-24",
       "totalTokens": 89912630,
-      "totalCost": 121.51815172877821
+      "totalCost": 121.51815172877821,
+      "sources": {
+        "codex": 89912630
+      }
     },
     {
       "date": "2026-06-25",
       "totalTokens": 18424944,
-      "totalCost": 24.901564336247773
+      "totalCost": 24.901564336247773,
+      "sources": {
+        "codex": 18424944
+      }
     },
     {
       "date": "2026-06-26",
       "totalTokens": 3815379,
-      "totalCost": 5.156537009592468
+      "totalCost": 5.156537009592468,
+      "sources": {
+        "codex": 3815379
+      }
     },
     {
       "date": "2026-06-27",
       "totalTokens": 50576113,
-      "totalCost": 68.35430988266978
+      "totalCost": 68.35430988266978,
+      "sources": {
+        "codex": 50576113
+      }
     },
     {
       "date": "2026-06-28",
       "totalTokens": 106335261,
-      "totalCost": 143.71356260313186
+      "totalCost": 143.71356260313186,
+      "sources": {
+        "codex": 106335261
+      }
     },
     {
       "date": "2026-06-29",
       "totalTokens": 21288954,
-      "totalCost": 28.77231310349814
+      "totalCost": 28.77231310349814,
+      "sources": {
+        "codex": 21288954
+      }
     },
     {
       "date": "2026-06-30",
       "totalTokens": 110001728,
-      "totalCost": 148.66884300383373
+      "totalCost": 148.66884300383373,
+      "sources": {
+        "codex": 110001728
+      }
     },
     {
       "date": "2026-07-02",
       "totalTokens": 71091748,
-      "totalCost": 96.08147175906282
+      "totalCost": 96.08147175906282,
+      "sources": {
+        "codex": 71091748
+      }
     },
     {
       "date": "2026-07-03",
       "totalTokens": 22123507,
-      "totalCost": 29.90022292083645
+      "totalCost": 29.90022292083645,
+      "sources": {
+        "codex": 22123507
+      }
     },
     {
       "date": "2026-07-04",
       "totalTokens": 15714868,
-      "totalCost": 21.238859479716268
+      "totalCost": 21.238859479716268,
+      "sources": {
+        "codex": 15714868
+      }
     },
     {
       "date": "2026-07-05",
       "totalTokens": 62513614,
-      "totalCost": 84.48800609176122
+      "totalCost": 84.48800609176122,
+      "sources": {
+        "codex": 62513614
+      }
     },
     {
       "date": "2026-07-06",
       "totalTokens": 70941121,
-      "totalCost": 95.87789730416755
+      "totalCost": 95.87789730416755,
+      "sources": {
+        "codex": 70941121
+      }
     },
     {
       "date": "2026-07-07",
       "totalTokens": 58407295,
-      "totalCost": 78.93825968473516
+      "totalCost": 78.93825968473516,
+      "sources": {
+        "codex": 58407295
+      }
     },
     {
       "date": "2026-07-08",
       "totalTokens": 43043427,
-      "totalCost": 58.17378151559563
+      "totalCost": 58.17378151559563,
+      "sources": {
+        "codex": 43043427
+      }
     },
     {
       "date": "2026-07-09",
       "totalTokens": 181891759,
-      "totalCost": 245.82920517814193
+      "totalCost": 245.82920517814193,
+      "sources": {
+        "codex": 181891759
+      }
     },
     {
       "date": "2026-07-10",
       "totalTokens": 227956085,
-      "totalCost": 308.0857730947061
+      "totalCost": 308.0857730947061,
+      "sources": {
+        "codex": 227956085
+      }
     },
     {
       "date": "2026-07-11",
       "totalTokens": 161957072,
-      "totalCost": 218.88720248584275
+      "totalCost": 218.88720248584275,
+      "sources": {
+        "codex": 161957072
+      }
     },
     {
       "date": "2026-07-12",
       "totalTokens": 196454563,
-      "totalCost": 265.51103437242153
+      "totalCost": 265.51103437242153,
+      "sources": {
+        "codex": 196454563
+      }
     },
     {
       "date": "2026-07-13",
       "totalTokens": 241774231,
-      "totalCost": 326.76118679618946
+      "totalCost": 326.76118679618946,
+      "sources": {
+        "codex": 241774231
+      }
     },
     {
       "date": "2026-07-14",
       "totalTokens": 146506902,
-      "totalCost": 198.00608598090434
+      "totalCost": 198.00608598090434,
+      "sources": {
+        "codex": 146506902
+      }
     },
     {
       "date": "2026-07-15",
       "totalTokens": 266715884,
-      "totalCost": 360.4701726596943
+      "totalCost": 360.4701726596943,
+      "sources": {
+        "codex": 266715884
+      }
     },
     {
       "date": "2026-07-16",
       "totalTokens": 430184453,
-      "totalCost": 581.4001840566276
+      "totalCost": 581.4001840566276,
+      "sources": {
+        "codex": 430184453
+      }
     },
     {
       "date": "2026-07-17",
       "totalTokens": 568492254,
-      "totalCost": 768.3250726645091
+      "totalCost": 768.3250726645091,
+      "sources": {
+        "codex": 568492254
+      }
     },
     {
       "date": "2026-07-18",
       "totalTokens": 367784766,
-      "totalCost": 497.06615186677544
+      "totalCost": 497.06615186677544,
+      "sources": {
+        "codex": 367784766
+      }
     },
     {
       "date": "2026-07-19",
       "totalTokens": 985502645,
-      "totalCost": 1331.920331373048
+      "totalCost": 1331.920331373048,
+      "sources": {
+        "codex": 985502645
+      }
     },
     {
       "date": "2026-07-20",
       "totalTokens": 417058951,
-      "totalCost": 563.6608882140704
+      "totalCost": 563.6608882140704,
+      "sources": {
+        "codex": 417058951
+      }
     },
     {
       "date": "2026-07-21",
       "totalTokens": 63414319,
-      "totalCost": 85.70532124373564
+      "totalCost": 85.70532124373564,
+      "sources": {
+        "codex": 63414319
+      }
     },
     {
       "date": "2026-07-22",
       "totalTokens": 14269580,
-      "totalCost": 19.285532939542964
+      "totalCost": 19.285532939542964,
+      "sources": {
+        "codex": 14269580
+      }
     },
     {
       "date": "2026-07-23",
       "totalTokens": 26387315,
-      "totalCost": 35.66281786980389
+      "totalCost": 35.66281786980389,
+      "sources": {
+        "codex": 26387315
+      }
     },
     {
       "date": "2026-07-24",
       "totalTokens": 37350658,
-      "totalCost": 50.47992619072208
+      "totalCost": 50.47992619072208,
+      "sources": {
+        "codex": 37350658
+      }
     },
     {
       "date": "2026-07-25",
       "totalTokens": 69784305,
-      "totalCost": 94.31444462560306
+      "totalCost": 94.31444462560306,
+      "sources": {
+        "codex": 69784305
+      }
     },
     {
       "date": "2026-07-26",
       "totalTokens": 7908103,
-      "totalCost": 10.687909587794353
+      "totalCost": 10.687909587794353,
+      "sources": {
+        "codex": 7908103
+      }
     },
     {
       "date": "2026-07-27",
       "totalTokens": 124169086,
-      "totalCost": 167.81622150938873
+      "totalCost": 167.81622150938873,
+      "sources": {
+        "codex": 124169086
+      }
     },
     {
       "date": "2026-07-28",
       "totalTokens": 471871419,
-      "totalCost": 637.7406899399548
+      "totalCost": 637.7406899399548,
+      "sources": {
+        "codex": 471871419
+      }
     },
     {
       "date": "2026-07-29",
       "totalTokens": 321963400,
-      "totalCost": 435.1379477200623
+      "totalCost": 435.1379477200623,
+      "sources": {
+        "codex": 321963400
+      }
     },
     {
       "date": "2026-07-30",
       "totalTokens": 442659939,
-      "totalCost": 598.2609743664901
+      "totalCost": 598.2609743664901,
+      "sources": {
+        "codex": 442659939
+      }
     },
     {
       "date": "2026-07-31",
       "totalTokens": 451535407,
-      "totalCost": 610.2562910098573
+      "totalCost": 610.2562910098573,
+      "sources": {
+        "codex": 451535407
+      }
     },
     {
       "date": "2026-08-01",
       "totalTokens": 434726885,
-      "totalCost": 587.5393431602336
+      "totalCost": 587.5393431602336,
+      "sources": {
+        "codex": 434726885
+      }
     },
     {
       "date": "2026-08-02",
       "totalTokens": 325563839,
-      "totalCost": 440.00399037382755
+      "totalCost": 440.00399037382755,
+      "sources": {
+        "codex": 325563839
+      }
     },
     {
       "date": "2026-08-03",
       "totalTokens": 206796188,
-      "totalCost": 279.48788229547887
+      "totalCost": 279.48788229547887,
+      "sources": {
+        "codex": 206796188
+      }
     },
     {
       "date": "2026-08-04",
       "totalTokens": 205177784,
-      "totalCost": 277.30058710869076
+      "totalCost": 277.30058710869076,
+      "sources": {
+        "codex": 205177784
+      }
     },
     {
       "date": "2026-08-05",
       "totalTokens": 118745919,
-      "totalCost": 160.48673698250408
+      "totalCost": 160.48673698250408,
+      "sources": {
+        "codex": 118745919
+      }
     },
     {
       "date": "2026-08-06",
       "totalTokens": 280859894,
-      "totalCost": 379.5859960232568
+      "totalCost": 379.5859960232568,
+      "sources": {
+        "codex": 280859894
+      }
     },
     {
       "date": "2026-08-07",
       "totalTokens": 114351152,
-      "totalCost": 154.54714915019815
+      "totalCost": 154.54714915019815,
+      "sources": {
+        "codex": 114351152
+      }
     },
     {
       "date": "2026-08-08",
       "totalTokens": 94874864,
-      "totalCost": 128.22467898891622
+      "totalCost": 128.22467898891622,
+      "sources": {
+        "codex": 94874864
+      }
     },
     {
       "date": "2026-08-09",
       "totalTokens": 270944549,
-      "totalCost": 366.1852713625147
+      "totalCost": 366.1852713625147,
+      "sources": {
+        "codex": 270944549
+      }
     },
     {
       "date": "2026-08-10",
       "totalTokens": 955515022,
-      "totalCost": 1291.3916478977742
+      "totalCost": 1291.3916478977742,
+      "sources": {
+        "codex": 955515022
+      }
     },
     {
       "date": "2026-08-11",
       "totalTokens": 714166099,
-      "totalCost": 965.2052706925784
+      "totalCost": 965.2052706925784,
+      "sources": {
+        "codex": 714166099
+      }
     },
     {
       "date": "2026-08-12",
       "totalTokens": 598830205,
-      "totalCost": 809.3272292331495
+      "totalCost": 809.3272292331495,
+      "sources": {
+        "codex": 598830205
+      }
     },
     {
       "date": "2026-08-13",
       "totalTokens": 125477988,
-      "totalCost": 169.5852205013446
+      "totalCost": 169.5852205013446,
+      "sources": {
+        "codex": 125477988
+      }
     },
     {
       "date": "2026-08-14",
       "totalTokens": 182487289,
-      "totalCost": 246.63407213508714
+      "totalCost": 246.63407213508714,
+      "sources": {
+        "codex": 182487289
+      }
     },
     {
       "date": "2026-08-15",
       "totalTokens": 189768911,
-      "totalCost": 256.4752840652421
+      "totalCost": 256.4752840652421,
+      "sources": {
+        "codex": 189768911
+      }
     },
     {
       "date": "2026-08-16",
       "totalTokens": 98988866,
-      "totalCost": 133.78480907574047
+      "totalCost": 133.78480907574047,
+      "sources": {
+        "codex": 98988866
+      }
     },
     {
       "date": "2026-08-17",
       "totalTokens": 131136700,
-      "totalCost": 177.23304732395513
+      "totalCost": 177.23304732395513,
+      "sources": {
+        "codex": 131136700
+      }
     },
     {
       "date": "2026-08-18",
       "totalTokens": 882003060,
-      "totalCost": 1192.039223747839
+      "totalCost": 1192.039223747839,
+      "sources": {
+        "codex": 882003060
+      }
     },
     {
       "date": "2026-08-19",
       "totalTokens": 303359412,
-      "totalCost": 409.9944029639545
+      "totalCost": 409.9944029639545,
+      "sources": {
+        "codex": 303359412
+      }
     },
     {
       "date": "2026-08-20",
       "totalTokens": 842878927,
-      "totalCost": 1139.1624217885271
+      "totalCost": 1139.1624217885271,
+      "sources": {
+        "codex": 842878927
+      }
     },
     {
       "date": "2026-08-21",
       "totalTokens": 802115847,
-      "totalCost": 1084.070560496378
+      "totalCost": 1084.070560496378,
+      "sources": {
+        "codex": 802115847
+      }
     },
     {
       "date": "2026-08-22",
       "totalTokens": 149975982,
-      "totalCost": 202.6945951458489
+      "totalCost": 202.6945951458489,
+      "sources": {
+        "codex": 149975982
+      }
     },
     {
       "date": "2026-08-23",
       "totalTokens": 225782160,
-      "totalCost": 305.14768366281
+      "totalCost": 305.14768366281,
+      "sources": {
+        "codex": 225782160
+      }
     },
     {
       "date": "2026-08-24",
       "totalTokens": 319136943,
-      "totalCost": 431.3179523469889
+      "totalCost": 431.3179523469889,
+      "sources": {
+        "codex": 319136943
+      }
     },
     {
       "date": "2026-08-25",
       "totalTokens": 588463709,
-      "totalCost": 795.3167678127265
+      "totalCost": 795.3167678127265,
+      "sources": {
+        "codex": 588463709
+      }
     },
     {
       "date": "2026-08-26",
       "totalTokens": 66955282,
-      "totalCost": 90.49098126836165
+      "totalCost": 90.49098126836165,
+      "sources": {
+        "codex": 66955282
+      }
     },
     {
       "date": "2026-08-27",
       "totalTokens": 175616649,
-      "totalCost": 237.348308010583
+      "totalCost": 237.348308010583,
+      "sources": {
+        "codex": 175616649
+      }
     },
     {
       "date": "2026-08-28",
       "totalTokens": 141580667,
-      "totalCost": 191.34821186264514
+      "totalCost": 191.34821186264514,
+      "sources": {
+        "codex": 141580667
+      }
     },
     {
       "date": "2026-08-29",
       "totalTokens": 70708083,
-      "totalCost": 95.56294325330094
+      "totalCost": 95.56294325330094,
+      "sources": {
+        "codex": 70708083
+      }
     },
     {
       "date": "2026-08-30",
       "totalTokens": 59406205,
-      "totalCost": 80.28830024014316
+      "totalCost": 80.28830024014316,
+      "sources": {
+        "codex": 59406205
+      }
     },
     {
       "date": "2026-08-31",
       "totalTokens": 87309598,
-      "totalCost": 118.00011830532185
+      "totalCost": 118.00011830532185,
+      "sources": {
+        "codex": 87309598
+      }
     },
     {
       "date": "2026-09-01",
       "totalTokens": 325317351,
-      "totalCost": 439.67085846362403
+      "totalCost": 439.67085846362403,
+      "sources": {
+        "codex": 325317351
+      }
     },
     {
       "date": "2026-09-02",
       "totalTokens": 332053880,
-      "totalCost": 448.77536973359037
+      "totalCost": 448.77536973359037,
+      "sources": {
+        "codex": 332053880
+      }
     },
     {
       "date": "2026-09-03",
       "totalTokens": 221562730,
-      "totalCost": 299.4450661890584
+      "totalCost": 299.4450661890584,
+      "sources": {
+        "codex": 221562730
+      }
     },
     {
       "date": "2026-09-04",
       "totalTokens": 531644585,
-      "totalCost": 718.5249430009258
+      "totalCost": 718.5249430009258,
+      "sources": {
+        "codex": 531644585
+      }
     },
     {
       "date": "2026-09-05",
       "totalTokens": 154520615,
-      "totalCost": 208.83672893112038
+      "totalCost": 208.83672893112038,
+      "sources": {
+        "codex": 154520615
+      }
     },
     {
       "date": "2026-09-06",
       "totalTokens": 179296608,
-      "totalCost": 242.3218230341974
+      "totalCost": 242.3218230341974,
+      "sources": {
+        "codex": 179296608
+      }
     },
     {
       "date": "2026-09-07",
       "totalTokens": 298704497,
-      "totalCost": 403.70322154422996
+      "totalCost": 403.70322154422996,
+      "sources": {
+        "codex": 298704497
+      }
     },
     {
       "date": "2026-09-08",
       "totalTokens": 342234901,
-      "totalCost": 462.53515914951424
+      "totalCost": 462.53515914951424,
+      "sources": {
+        "codex": 342234901
+      }
     },
     {
       "date": "2026-09-09",
       "totalTokens": 202339991,
-      "totalCost": 273.46527097625346
+      "totalCost": 273.46527097625346,
+      "sources": {
+        "codex": 202339991
+      }
     },
     {
       "date": "2026-09-10",
       "totalTokens": 403726708,
-      "totalCost": 545.6421790765561
+      "totalCost": 545.6421790765561,
+      "sources": {
+        "codex": 403726708
+      }
     },
     {
       "date": "2026-09-11",
       "totalTokens": 340954379,
-      "totalCost": 460.80451611651614
+      "totalCost": 460.80451611651614,
+      "sources": {
+        "codex": 340954379
+      }
     },
     {
       "date": "2026-09-12",
       "totalTokens": 102854557,
-      "totalCost": 139.00934344287634
+      "totalCost": 139.00934344287634,
+      "sources": {
+        "codex": 102854557
+      }
     },
     {
       "date": "2026-09-13",
       "totalTokens": 127659896,
-      "totalCost": 172.5340990671505
+      "totalCost": 172.5340990671505,
+      "sources": {
+        "codex": 127659896
+      }
     },
     {
       "date": "2026-09-14",
       "totalTokens": 224780676,
-      "totalCost": 303.7941643111244
+      "totalCost": 303.7941643111244,
+      "sources": {
+        "codex": 224780676
+      }
     },
     {
       "date": "2026-09-15",
       "totalTokens": 313193404,
-      "totalCost": 423.2851779302255
+      "totalCost": 423.2851779302255,
+      "sources": {
+        "codex": 313193404
+      }
     },
     {
       "date": "2026-09-16",
       "totalTokens": 380663730,
-      "totalCost": 514.4722482234438
+      "totalCost": 514.4722482234438,
+      "sources": {
+        "codex": 380663730
+      }
     },
     {
       "date": "2026-09-17",
       "totalTokens": 444706729,
-      "totalCost": 601.0272391034568
+      "totalCost": 601.0272391034568,
+      "sources": {
+        "codex": 444706729
+      }
     },
     {
       "date": "2026-09-18",
       "totalTokens": 139741192,
-      "totalCost": 188.86213618950228
+      "totalCost": 188.86213618950228,
+      "sources": {
+        "codex": 139741192
+      }
     },
     {
       "date": "2026-09-19",
       "totalTokens": 228131845,
-      "totalCost": 308.3233151435578
+      "totalCost": 308.3233151435578,
+      "sources": {
+        "codex": 228131845
+      }
     },
     {
       "date": "2026-09-20",
       "totalTokens": 136461517,
-      "totalCost": 184.4296104779189
+      "totalCost": 184.4296104779189,
+      "sources": {
+        "codex": 136461517
+      }
     },
     {
       "date": "2026-09-21",
       "totalTokens": 153465754,
-      "totalCost": 207.41106983238453
+      "totalCost": 207.41106983238453,
+      "sources": {
+        "codex": 153465754
+      }
     },
     {
       "date": "2026-09-22",
       "totalTokens": 118632971,
-      "totalCost": 160.33408621251257
+      "totalCost": 160.33408621251257,
+      "sources": {
+        "codex": 118632971
+      }
     },
     {
       "date": "2026-09-23",
       "totalTokens": 64781531,
-      "totalCost": 87.55312699985029
+      "totalCost": 87.55312699985029,
+      "sources": {
+        "codex": 64781531
+      }
     },
     {
       "date": "2026-09-24",
       "totalTokens": 71791793,
-      "totalCost": 97.02759217092235
+      "totalCost": 97.02759217092235,
+      "sources": {
+        "codex": 71791793
+      }
     },
     {
       "date": "2026-09-25",
       "totalTokens": 108583781,
-      "totalCost": 146.7524681998783
+      "totalCost": 146.7524681998783,
+      "sources": {
+        "codex": 108583781
+      }
     },
     {
       "date": "2026-09-26",
       "totalTokens": 456395626,
-      "totalCost": 616.8249435993444
+      "totalCost": 616.8249435993444,
+      "sources": {
+        "codex": 456395626
+      }
     },
     {
       "date": "2026-09-27",
       "totalTokens": 472225605,
-      "totalCost": 638.2193771731967
+      "totalCost": 638.2193771731967,
+      "sources": {
+        "codex": 472225605
+      }
     },
     {
       "date": "2026-09-28",
       "totalTokens": 212098484,
-      "totalCost": 286.65400800928455
+      "totalCost": 286.65400800928455,
+      "sources": {
+        "codex": 212098484
+      }
     },
     {
       "date": "2026-09-29",
       "totalTokens": 126082731,
-      "totalCost": 170.40253895405715
+      "totalCost": 170.40253895405715,
+      "sources": {
+        "codex": 126082731
+      }
     },
     {
       "date": "2026-09-30",
       "totalTokens": 119393360,
-      "totalCost": 161.36176236740755
+      "totalCost": 161.36176236740755,
+      "sources": {
+        "codex": 119393360
+      }
     },
     {
       "date": "2026-10-01",
       "totalTokens": 120129346,
-      "totalCost": 162.35645753335095
+      "totalCost": 162.35645753335095,
+      "sources": {
+        "codex": 120129346
+      }
     },
     {
       "date": "2026-10-02",
       "totalTokens": 157572527,
-      "totalCost": 212.96142982663284
+      "totalCost": 212.96142982663284,
+      "sources": {
+        "codex": 157572527
+      }
     },
     {
       "date": "2026-10-03",
       "totalTokens": 252896778,
-      "totalCost": 341.79346150505376
+      "totalCost": 341.79346150505376,
+      "sources": {
+        "codex": 252896778
+      }
     },
     {
       "date": "2026-10-04",
       "totalTokens": 216907525,
-      "totalCost": 293.1534928303593
+      "totalCost": 293.1534928303593,
+      "sources": {
+        "codex": 216907525
+      }
     },
     {
       "date": "2026-10-05",
       "totalTokens": 221675457,
-      "totalCost": 299.59741827452103
+      "totalCost": 299.59741827452103,
+      "sources": {
+        "codex": 221675457
+      }
     },
     {
       "date": "2026-10-06",
       "totalTokens": 354474487,
-      "totalCost": 479.07712737628543
+      "totalCost": 479.07712737628543,
+      "sources": {
+        "codex": 354474487
+      }
     },
     {
       "date": "2026-10-07",
       "totalTokens": 181292088,
-      "totalCost": 245.0187416029429
+      "totalCost": 245.0187416029429,
+      "sources": {
+        "codex": 181292088
+      }
     },
     {
       "date": "2026-10-08",
       "totalTokens": 326562764,
-      "totalCost": 441.35405120194116
+      "totalCost": 441.35405120194116,
+      "sources": {
+        "codex": 326562764
+      }
     },
     {
       "date": "2026-10-09",
       "totalTokens": 180197116,
-      "totalCost": 243.53887193797186
+      "totalCost": 243.53887193797186,
+      "sources": {
+        "codex": 180197116
+      }
     },
     {
       "date": "2026-10-10",
       "totalTokens": 124786635,
-      "totalCost": 168.65084744661195
+      "totalCost": 168.65084744661195,
+      "sources": {
+        "codex": 124786635
+      }
     },
     {
       "date": "2026-10-11",
       "totalTokens": 89339338,
-      "totalCost": 120.74333973361252
+      "totalCost": 120.74333973361252,
+      "sources": {
+        "codex": 89339338
+      }
     },
     {
       "date": "2026-10-12",
       "totalTokens": 115557933,
-      "totalCost": 156.1781302110503
+      "totalCost": 156.1781302110503,
+      "sources": {
+        "codex": 115557933
+      }
     },
     {
       "date": "2026-10-13",
       "totalTokens": 128260705,
-      "totalCost": 173.3461006649462
+      "totalCost": 173.3461006649462,
+      "sources": {
+        "codex": 128260705
+      }
     },
     {
       "date": "2026-10-14",
       "totalTokens": 229607384,
-      "totalCost": 310.3175263248316
+      "totalCost": 310.3175263248316,
+      "sources": {
+        "codex": 229607384
+      }
     },
     {
       "date": "2026-10-15",
       "totalTokens": 223814056,
-      "totalCost": 302.48776413326203
+      "totalCost": 302.48776413326203,
+      "sources": {
+        "codex": 223814056
+      }
     },
     {
       "date": "2026-10-16",
       "totalTokens": 185382196,
-      "totalCost": 250.5465786212916
+      "totalCost": 250.5465786212916,
+      "sources": {
+        "codex": 185382196
+      }
     },
     {
       "date": "2026-10-17",
       "totalTokens": 166488894,
-      "totalCost": 225.01202202903497
+      "totalCost": 225.01202202903497,
+      "sources": {
+        "codex": 166488894
+      }
     },
     {
       "date": "2026-10-18",
       "totalTokens": 149460651,
-      "totalCost": 201.99811823655884
+      "totalCost": 201.99811823655884,
+      "sources": {
+        "codex": 149460651
+      }
     },
     {
       "date": "2026-10-19",
       "totalTokens": 403346481,
-      "totalCost": 545.1282970749132
+      "totalCost": 545.1282970749132,
+      "sources": {
+        "codex": 403346481
+      }
     },
     {
       "date": "2026-10-20",
       "totalTokens": 1706015829,
-      "totalCost": 2305.7037744321274
+      "totalCost": 2305.7037744321274,
+      "sources": {
+        "codex": 1706015829
+      }
     },
     {
       "date": "2026-10-21",
       "totalTokens": 2329066646,
-      "totalCost": 3147.765492735165
+      "totalCost": 3147.765492735165,
+      "sources": {
+        "codex": 2329066646
+      }
     },
     {
       "date": "2026-10-22",
       "totalTokens": 129551433,
-      "totalCost": 175.0905372468211
+      "totalCost": 175.0905372468211,
+      "sources": {
+        "codex": 129551433
+      }
     },
     {
       "date": "2026-10-23",
       "totalTokens": 96940209,
-      "totalCost": 131.01602106268575
+      "totalCost": 131.01602106268575,
+      "sources": {
+        "codex": 96940209
+      }
     },
     {
       "date": "2026-10-24",
       "totalTokens": 819302827,
-      "totalCost": 1107.2989995198998
+      "totalCost": 1107.2989995198998,
+      "sources": {
+        "codex": 819302827
+      }
     },
     {
       "date": "2026-10-25",
-      "totalTokens": 1883473027,
-      "totalCost": 2545.539609641573
+      "totalTokens": 2362452711,
+      "totalCost": 2705.0965166415726,
+      "sources": {
+        "codex": 1883473027,
+        "claudeCode": 478979684
+      }
     },
     {
       "date": "2026-10-26",
       "totalTokens": 540987158,
-      "totalCost": 731.1515584536289
+      "totalCost": 731.1515584536289,
+      "sources": {
+        "codex": 540987158
+      }
     },
     {
       "date": "2026-10-27",
       "totalTokens": 277000791,
-      "totalCost": 374.3703654284118
+      "totalCost": 374.3703654284118,
+      "sources": {
+        "codex": 277000791
+      }
     },
     {
       "date": "2026-10-28",
       "totalTokens": 302850741,
-      "totalCost": 409.30692713594203
+      "totalCost": 409.30692713594203,
+      "sources": {
+        "codex": 302850741
+      }
     },
     {
       "date": "2026-10-29",
       "totalTokens": 172088190,
-      "totalCost": 232.57954731332865
+      "totalCost": 232.57954731332865,
+      "sources": {
+        "codex": 172088190
+      }
     },
     {
       "date": "2026-10-30",
       "totalTokens": 143009828,
-      "totalCost": 193.2797425412923
+      "totalCost": 193.2797425412923,
+      "sources": {
+        "codex": 143009828
+      }
     },
     {
       "date": "2026-10-31",
       "totalTokens": 190478980,
-      "totalCost": 257.434952050484
+      "totalCost": 257.434952050484,
+      "sources": {
+        "codex": 190478980
+      }
     },
     {
       "date": "2026-11-01",
       "totalTokens": 174187859,
-      "totalCost": 235.4172787435205
+      "totalCost": 235.4172787435205,
+      "sources": {
+        "codex": 174187859
+      }
     },
     {
       "date": "2026-11-02",
       "totalTokens": 300112965,
-      "totalCost": 405.60678534977234
+      "totalCost": 405.60678534977234,
+      "sources": {
+        "codex": 300112965
+      }
     },
     {
       "date": "2026-11-03",
       "totalTokens": 165517848,
-      "totalCost": 223.69964005151274
+      "totalCost": 223.69964005151274,
+      "sources": {
+        "codex": 165517848
+      }
     },
     {
       "date": "2026-11-04",
       "totalTokens": 193625096,
-      "totalCost": 261.686970943095
+      "totalCost": 261.686970943095,
+      "sources": {
+        "codex": 193625096
+      }
     },
     {
       "date": "2026-11-05",
       "totalTokens": 102003857,
-      "totalCost": 137.85961073373778
+      "totalCost": 137.85961073373778,
+      "sources": {
+        "codex": 102003857
+      }
     },
     {
       "date": "2026-11-06",
       "totalTokens": 170296846,
-      "totalCost": 230.15852134633784
+      "totalCost": 230.15852134633784,
+      "sources": {
+        "codex": 170296846
+      }
     },
     {
       "date": "2026-11-07",
       "totalTokens": 69518541,
-      "totalCost": 93.95526093721526
+      "totalCost": 93.95526093721526,
+      "sources": {
+        "codex": 69518541
+      }
     },
     {
       "date": "2026-11-08",
       "totalTokens": 80753298,
-      "totalCost": 109.13918899895646
+      "totalCost": 109.13918899895646,
+      "sources": {
+        "codex": 80753298
+      }
     },
     {
       "date": "2026-11-09",
       "totalTokens": 97871614,
-      "totalCost": 132.2748276854143
+      "totalCost": 132.2748276854143,
+      "sources": {
+        "codex": 97871614
+      }
     },
     {
       "date": "2026-11-10",
       "totalTokens": 163027781,
-      "totalCost": 220.33428037378093
+      "totalCost": 220.33428037378093,
+      "sources": {
+        "codex": 163027781
+      }
     },
     {
       "date": "2026-11-11",
       "totalTokens": 265584438,
-      "totalCost": 358.9410078838344
+      "totalCost": 358.9410078838344,
+      "sources": {
+        "codex": 265584438
+      }
     },
     {
       "date": "2026-11-12",
       "totalTokens": 64344234,
-      "totalCost": 86.96211411104323
+      "totalCost": 86.96211411104323,
+      "sources": {
+        "codex": 64344234
+      }
     },
     {
       "date": "2026-11-13",
       "totalTokens": 128406874,
-      "totalCost": 173.54365007174303
+      "totalCost": 173.54365007174303,
+      "sources": {
+        "codex": 128406874
+      }
     },
     {
       "date": "2026-11-14",
       "totalTokens": 68934764,
-      "totalCost": 93.166278320849
+      "totalCost": 93.166278320849,
+      "sources": {
+        "codex": 68934764
+      }
     },
     {
       "date": "2026-11-15",
       "totalTokens": 158816881,
-      "totalCost": 214.64319131193596
+      "totalCost": 214.64319131193596,
+      "sources": {
+        "codex": 158816881
+      }
     },
     {
       "date": "2026-11-16",
       "totalTokens": 301720885,
-      "totalCost": 407.7799112668737
+      "totalCost": 407.7799112668737,
+      "sources": {
+        "codex": 301720885
+      }
     },
     {
       "date": "2026-11-17",
       "totalTokens": 153819308,
-      "totalCost": 207.88890290896472
+      "totalCost": 207.88890290896472,
+      "sources": {
+        "codex": 153819308
+      }
     },
     {
       "date": "2026-11-18",
       "totalTokens": 189316209,
-      "totalCost": 255.86345110780417
+      "totalCost": 255.86345110780417,
+      "sources": {
+        "codex": 189316209
+      }
     },
     {
       "date": "2026-11-19",
       "totalTokens": 159402293,
-      "totalCost": 215.43438365321043
+      "totalCost": 215.43438365321043,
+      "sources": {
+        "codex": 159402293
+      }
     },
     {
       "date": "2026-11-20",
       "totalTokens": 204338237,
-      "totalCost": 276.16592783190794
+      "totalCost": 276.16592783190794,
+      "sources": {
+        "codex": 204338237
+      }
     },
     {
       "date": "2026-11-21",
       "totalTokens": 88560980,
-      "totalCost": 119.69137822894618
+      "totalCost": 119.69137822894618,
+      "sources": {
+        "codex": 88560980
+      }
     },
     {
       "date": "2026-11-22",
       "totalTokens": 112261751,
-      "totalCost": 151.72329506273277
+      "totalCost": 151.72329506273277,
+      "sources": {
+        "codex": 112261751
+      }
     },
     {
       "date": "2026-11-23",
       "totalTokens": 227171124,
-      "totalCost": 307.0248875450433
+      "totalCost": 307.0248875450433,
+      "sources": {
+        "codex": 227171124
+      }
     },
     {
       "date": "2026-11-24",
       "totalTokens": 99384579,
-      "totalCost": 134.31962061862438
+      "totalCost": 134.31962061862438,
+      "sources": {
+        "codex": 99384579
+      }
     },
     {
       "date": "2026-11-25",
-      "totalTokens": 459298409,
-      "totalCost": 620.748094607492
+      "totalTokens": 699950284,
+      "totalCost": 753.0168030074922,
+      "sources": {
+        "codex": 459298409,
+        "claudeCode": 240651875
+      }
     },
     {
       "date": "2026-11-26",
-      "totalTokens": 850417780,
-      "totalCost": 1149.351284940622
+      "totalTokens": 1616240466,
+      "totalCost": 1680.7380167556219,
+      "sources": {
+        "codex": 850417780,
+        "claudeCode": 765822686
+      }
     },
     {
       "date": "2026-11-27",
-      "totalTokens": 148336975,
-      "totalCost": 200.47945472218953
+      "totalTokens": 546570512,
+      "totalCost": 449.1602375721893,
+      "sources": {
+        "codex": 148336975,
+        "claudeCode": 398233537
+      }
     },
     {
       "date": "2026-11-28",
-      "totalTokens": 108792280,
-      "totalCost": 147.03425745592943
+      "totalTokens": 284797611,
+      "totalCost": 282.4401362559295,
+      "sources": {
+        "codex": 108792280,
+        "claudeCode": 176005331
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "totalTokens": 1119987486,
+      "totalCost": 1409.729363407835,
+      "sources": {
+        "codex": 931840507,
+        "claudeCode": 188146979
+      }
     }
   ],
   "theme": {
-    "date": "2026-11-29",
-    "name": "amber 39",
-    "hue": 39,
-    "saturation": 89,
-    "lightness": 53,
-    "hex": "#f2a71c",
-    "light": "#f2c778",
-    "dark": "#ab7207"
+    "date": "2026-11-30",
+    "name": "green 134",
+    "hue": 134,
+    "saturation": 77,
+    "lightness": 56,
+    "hex": "#38e561",
+    "light": "#8eeca4",
+    "dark": "#0fb335"
   }
 }

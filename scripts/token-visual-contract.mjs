@@ -1,3 +1,4 @@
+import { validateCombinedPayload } from './combined-token-usage.mjs';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -30,9 +31,7 @@ export function verifyProfileTokenVisuals({
     `Trend total ${dailyTotal} does not match daily coverage ${payload.dailyCoverage?.totalTokens}.`
   );
 
-  ensure(payload.scope === 'account-lifetime', 'Expected account lifetime usage.');
-  ensure(Number.isSafeInteger(payload.totals?.totalTokens) && payload.totals.totalTokens >= 0, 'Invalid lifetime total.');
-  ensure(payload.totals.totalCost === payload.totals.totalTokens / 1e6 * payload.pricing.usdPerMillionTokens, 'Cost must use the disclosed average.');
+  validateCombinedPayload(payload);
   const lastDailyDate = dates.at(-1);
   ensure(
     dates.length === 0 || (payload.range?.endDate && lastDailyDate <= payload.range.endDate),
@@ -53,7 +52,7 @@ export function verifyProfileTokenVisuals({
     'README does not reference the synchronized trend graph and total.'
   );
   ensure(
-    trendSvg.includes('<title id="title">Codex tokens over time</title>') &&
+    trendSvg.includes('<title id="title">Tokens over time</title>') &&
       trendSvg.includes(`ending at ${compactTotal}.`) &&
       trendSvg.includes(`>${start}</text>`) &&
       trendSvg.includes(`>${end}</text>`),
