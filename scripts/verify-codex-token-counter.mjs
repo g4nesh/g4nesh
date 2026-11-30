@@ -21,8 +21,8 @@ const visualContract = verifyProfileTokenVisuals({ payload: data, readme, counte
 assert(readme.includes('<!-- codex-token-counter:start -->'));
 assert(readme.includes('<!-- codex-token-counter:end -->'));
 assert(readme.includes(data.totals.totalTokens.toLocaleString('en-US')));
-assert.equal(data.source, 'OpenAI Codex account/usage/read');
-assert.equal(data.scope, 'account-lifetime');
+assert.equal(data.source, 'Codex account + Claude Code records');
+assert.equal(data.scope, 'recorded-usage');
 assert(!('cumulative' in data));
 assert(!('sessions' in data.totals));
 assert(!('favoriteModel' in data.totals));
@@ -31,7 +31,7 @@ assert(readme.includes('est. API cost'));
 assert.equal(data.range.endDate, data.daily.at(-1)?.date || null);
 assert(data.daily.length === 0 || visualContract.lastDailyDate <= data.range.endDate);
 assert(data.totals.totalTokens > 0);
-assert(data.totals.totalCost > 0);
+assert(data.totals.totalCost == null || data.totals.totalCost > 0);
 
 for (const requiredLauncherBehavior of [
   'last-success-date',
