@@ -2,14 +2,14 @@
   "schemaVersion": 2,
   "source": "Codex account + Claude Code records",
   "scope": "recorded-usage",
-  "generatedAt": "2026-12-07T00:58:47.940Z",
+  "generatedAt": "2026-12-08T01:02:14.150Z",
   "totals": {
-    "totalTokens": 49661258189,
-    "totalCost": 65436.597984868815
+    "totalTokens": 49661334144,
+    "totalCost": 65436.63314666882
   },
   "sources": {
     "codex": {
-      "generatedAt": "2026-12-07T00:58:46.990Z",
+      "generatedAt": "2026-12-08T01:02:13.290Z",
       "source": "OpenAI Codex account/usage/read",
       "scope": "account-lifetime",
       "pricing": {
@@ -1432,7 +1432,7 @@
     "claudeCode": {
       "source": "Claude Code saved records",
       "scope": "recorded-this-mac",
-      "generatedAt": "2026-12-07T00:58:47.006Z",
+      "generatedAt": "2026-12-08T01:02:13.320Z",
       "coverage": "Available Claude Code records from this Mac, including subagents; duplicate requests counted once.",
       "pricing": {
         "checkedAt": "2026-11-30",
@@ -1470,28 +1470,28 @@
         }
       },
       "totals": {
-        "totalTokens": 2253124265,
-        "knownCost": 1363.8552416650014,
+        "totalTokens": 2253200220,
+        "knownCost": 1363.8904034650013,
         "unpricedTokens": 0,
-        "requests": 5814,
-        "input_tokens": 12128,
-        "output_tokens": 13370824,
-        "cache_creation_input_tokens": 43029849,
-        "cache_read_input_tokens": 2196711464,
-        "totalCost": 1363.8552416650014
+        "requests": 5815,
+        "input_tokens": 12130,
+        "output_tokens": 13371614,
+        "cache_creation_input_tokens": 43030403,
+        "cache_read_input_tokens": 2196786073,
+        "totalCost": 1363.8904034650013
       },
       "models": [
         {
           "model": "claude-opus-5-5",
-          "totalTokens": 866576420,
-          "knownCost": 315.2902898000002,
+          "totalTokens": 866652375,
+          "knownCost": 315.32545160000024,
           "unpricedTokens": 0,
-          "requests": 2305,
-          "input_tokens": 4874,
-          "output_tokens": 3298304,
-          "cache_creation_input_tokens": 10315978,
-          "cache_read_input_tokens": 852957264,
-          "totalCost": 315.2902898000002
+          "requests": 2306,
+          "input_tokens": 4876,
+          "output_tokens": 3299094,
+          "cache_creation_input_tokens": 10316532,
+          "cache_read_input_tokens": 853031873,
+          "totalCost": 315.32545160000024
         },
         {
           "model": "claude-haiku-5-5",
@@ -1605,15 +1605,15 @@
         },
         {
           "date": "2026-12-07",
-          "totalTokens": 147592,
-          "knownCost": 0.379054,
+          "totalTokens": 223547,
+          "knownCost": 0.4142158,
           "unpricedTokens": 0,
-          "requests": 2,
-          "input_tokens": 4,
-          "output_tokens": 4519,
-          "cache_creation_input_tokens": 33339,
-          "cache_read_input_tokens": 109730,
-          "totalCost": 0.379054
+          "requests": 3,
+          "input_tokens": 6,
+          "output_tokens": 5309,
+          "cache_creation_input_tokens": 33893,
+          "cache_read_input_tokens": 184339,
+          "totalCost": 0.4142158
         }
       ],
       "range": {
@@ -1623,7 +1623,7 @@
     }
   },
   "dailyCoverage": {
-    "totalTokens": 49661258189,
+    "totalTokens": 49661334144,
     "available": true,
     "lifetimeMinusDailyTokens": 0
   },
@@ -3849,21 +3849,21 @@
     },
     {
       "date": "2026-12-07",
-      "totalTokens": 147592,
-      "totalCost": 0.379054,
+      "totalTokens": 223547,
+      "totalCost": 0.4142158,
       "sources": {
-        "claudeCode": 147592
+        "claudeCode": 223547
       }
     }
   ],
   "theme": {
-    "date": "2026-12-06",
-    "name": "blue 183",
-    "hue": 183,
-    "saturation": 80,
-    "lightness": 52,
-    "hex": "#23dde7",
-    "light": "#7ae5eb",
-    "dark": "#0a9ba3"
+    "date": "2026-12-07",
+    "name": "green 121",
+    "hue": 121,
+    "saturation": 84,
+    "lightness": 56,
+    "hex": "#31ed34",
+    "light": "#89f08b",
+    "dark": "#08ba0b"
   }
 }
