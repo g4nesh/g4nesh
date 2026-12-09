@@ -2,14 +2,14 @@
   "schemaVersion": 2,
   "source": "Codex account + Claude Code records",
   "scope": "recorded-usage",
-  "generatedAt": "2026-12-08T01:02:14.150Z",
+  "generatedAt": "2026-12-09T01:04:01.372Z",
   "totals": {
-    "totalTokens": 49661334144,
-    "totalCost": 65436.63314666882
+    "totalTokens": 50243787098,
+    "totalCost": 66223.82629671956
   },
   "sources": {
     "codex": {
-      "generatedAt": "2026-12-08T01:02:13.290Z",
+      "generatedAt": "2026-12-09T01:04:00.495Z",
       "source": "OpenAI Codex account/usage/read",
       "scope": "account-lifetime",
       "pricing": {
@@ -26,32 +26,27 @@
         "formula": "tokens / 1,000,000 × usdPerMillionTokens"
       },
       "range": {
-        "startDate": "2025-12-08",
-        "endDate": "2026-12-06"
+        "startDate": "2026-01-07",
+        "endDate": "2026-12-08"
       },
       "totals": {
-        "totalTokens": 47408133924,
-        "totalCost": 64072.74274320382
+        "totalTokens": 47990586878,
+        "totalCost": 64859.93589325456
       },
       "summary": {
-        "lifetimeTokens": 47408133924,
+        "lifetimeTokens": 47990586878,
         "peakDailyTokens": 2329066646,
         "longestRunningTurnSec": 397549,
-        "currentStreakDays": 158,
-        "longestStreakDays": 158
+        "currentStreakDays": 160,
+        "longestStreakDays": 160
       },
       "dailyCoverage": {
         "available": true,
-        "totalTokens": 47408133924,
+        "totalTokens": 47990586878,
         "lifetimeMinusDailyTokens": 0,
         "note": "Daily buckets are the history returned by OpenAI and can differ from the lifetime counter. No missing tokens are assigned to invented dates."
       },
       "daily": [
-        {
-          "date": "2025-12-08",
-          "totalTokens": 1106491,
-          "totalCost": 1.495437751342915
-        },
         {
           "date": "2026-01-07",
           "totalTokens": 1840073,
@@ -1424,15 +1419,25 @@
         },
         {
           "date": "2026-12-06",
-          "totalTokens": 40721590,
-          "totalCost": 55.03578698851427
+          "totalTokens": 356459114,
+          "totalCost": 481.75937796678676
+        },
+        {
+          "date": "2026-12-07",
+          "totalTokens": 183116471,
+          "totalCost": 247.48442023124463
+        },
+        {
+          "date": "2026-12-08",
+          "totalTokens": 84705450,
+          "totalCost": 114.48057659257032
         }
       ]
     },
     "claudeCode": {
       "source": "Claude Code saved records",
       "scope": "recorded-this-mac",
-      "generatedAt": "2026-12-08T01:02:13.320Z",
+      "generatedAt": "2026-12-09T01:04:00.522Z",
       "coverage": "Available Claude Code records from this Mac, including subagents; duplicate requests counted once.",
       "pricing": {
         "checkedAt": "2026-11-30",
@@ -1623,23 +1628,15 @@
     }
   },
   "dailyCoverage": {
-    "totalTokens": 49661334144,
+    "totalTokens": 50243787098,
     "available": true,
     "lifetimeMinusDailyTokens": 0
   },
   "range": {
-    "startDate": "2025-12-08",
-    "endDate": "2026-12-07"
+    "startDate": "2026-01-07",
+    "endDate": "2026-12-08"
   },
   "daily": [
-    {
-      "date": "2025-12-08",
-      "totalTokens": 1106491,
-      "totalCost": 1.495437751342915,
-      "sources": {
-        "codex": 1106491
-      }
-    },
     {
       "date": "2026-01-07",
       "totalTokens": 1840073,
@@ -3841,29 +3838,38 @@
     },
     {
       "date": "2026-12-06",
-      "totalTokens": 40721590,
-      "totalCost": 55.03578698851427,
+      "totalTokens": 356459114,
+      "totalCost": 481.75937796678676,
       "sources": {
-        "codex": 40721590
+        "codex": 356459114
       }
     },
     {
       "date": "2026-12-07",
-      "totalTokens": 223547,
-      "totalCost": 0.4142158,
+      "totalTokens": 183340018,
+      "totalCost": 247.89863603124462,
       "sources": {
+        "codex": 183116471,
         "claudeCode": 223547
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "totalTokens": 84705450,
+      "totalCost": 114.48057659257032,
+      "sources": {
+        "codex": 84705450
       }
     }
   ],
   "theme": {
-    "date": "2026-12-07",
-    "name": "green 121",
-    "hue": 121,
-    "saturation": 84,
+    "date": "2026-12-08",
+    "name": "amber 61",
+    "hue": 61,
+    "saturation": 88,
     "lightness": 56,
-    "hex": "#31ed34",
-    "light": "#89f08b",
-    "dark": "#08ba0b"
+    "hex": "#eef22c",
+    "light": "#f1f386",
+    "dark": "#b7ba08"
   }
 }
