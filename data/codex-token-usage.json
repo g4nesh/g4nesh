@@ -2,14 +2,14 @@
   "schemaVersion": 2,
   "source": "Codex account + Claude Code records",
   "scope": "recorded-usage",
-  "generatedAt": "2026-12-09T01:04:01.372Z",
+  "generatedAt": "2026-12-10T01:05:32.762Z",
   "totals": {
     "totalTokens": 50243787098,
     "totalCost": 66223.82629671956
   },
   "sources": {
     "codex": {
-      "generatedAt": "2026-12-09T01:04:00.495Z",
+      "generatedAt": "2026-12-10T01:05:31.945Z",
       "source": "OpenAI Codex account/usage/read",
       "scope": "account-lifetime",
       "pricing": {
@@ -1437,7 +1437,7 @@
     "claudeCode": {
       "source": "Claude Code saved records",
       "scope": "recorded-this-mac",
-      "generatedAt": "2026-12-09T01:04:00.522Z",
+      "generatedAt": "2026-12-10T01:05:31.958Z",
       "coverage": "Available Claude Code records from this Mac, including subagents; duplicate requests counted once.",
       "pricing": {
         "checkedAt": "2026-11-30",
@@ -3863,13 +3863,13 @@
     }
   ],
   "theme": {
-    "date": "2026-12-08",
-    "name": "amber 61",
-    "hue": 61,
-    "saturation": 88,
-    "lightness": 56,
-    "hex": "#eef22c",
-    "light": "#f1f386",
-    "dark": "#b7ba08"
+    "date": "2026-12-09",
+    "name": "blue 240",
+    "hue": 240,
+    "saturation": 78,
+    "lightness": 60,
+    "hex": "#4949e9",
+    "light": "#9f9fef",
+    "dark": "#0f0fc7"
   }
 }
