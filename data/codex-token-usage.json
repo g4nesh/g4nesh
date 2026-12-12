@@ -2,14 +2,14 @@
   "schemaVersion": 2,
   "source": "Codex account + Claude Code records",
   "scope": "recorded-usage",
-  "generatedAt": "2026-12-11T01:04:10.318Z",
+  "generatedAt": "2026-12-12T00:57:24.601Z",
   "totals": {
-    "totalTokens": 50243787098,
-    "totalCost": 66223.82629671956
+    "totalTokens": 51347413642,
+    "totalCost": 67715.39269652011
   },
   "sources": {
     "codex": {
-      "generatedAt": "2026-12-11T01:04:09.475Z",
+      "generatedAt": "2026-12-12T00:57:23.758Z",
       "source": "OpenAI Codex account/usage/read",
       "scope": "account-lifetime",
       "pricing": {
@@ -27,22 +27,22 @@
       },
       "range": {
         "startDate": "2026-01-07",
-        "endDate": "2026-12-08"
+        "endDate": "2026-12-11"
       },
       "totals": {
-        "totalTokens": 47990586878,
-        "totalCost": 64859.93589325456
+        "totalTokens": 49094213422,
+        "totalCost": 66351.5022930551
       },
       "summary": {
-        "lifetimeTokens": 47990586878,
+        "lifetimeTokens": 49094213422,
         "peakDailyTokens": 2329066646,
         "longestRunningTurnSec": 397549,
-        "currentStreakDays": 160,
-        "longestStreakDays": 160
+        "currentStreakDays": 163,
+        "longestStreakDays": 163
       },
       "dailyCoverage": {
         "available": true,
-        "totalTokens": 47990586878,
+        "totalTokens": 49094213422,
         "lifetimeMinusDailyTokens": 0,
         "note": "Daily buckets are the history returned by OpenAI and can differ from the lifetime counter. No missing tokens are assigned to invented dates."
       },
@@ -1429,15 +1429,30 @@
         },
         {
           "date": "2026-12-08",
-          "totalTokens": 84705450,
-          "totalCost": 114.48057659257032
+          "totalTokens": 201270175,
+          "totalCost": 272.0193999900541
+        },
+        {
+          "date": "2026-12-09",
+          "totalTokens": 119910943,
+          "totalCost": 162.0612828855621
+        },
+        {
+          "date": "2026-12-10",
+          "totalTokens": 412858383,
+          "totalCost": 557.9837629918292
+        },
+        {
+          "date": "2026-12-11",
+          "totalTokens": 454292493,
+          "totalCost": 613.9825305256771
         }
       ]
     },
     "claudeCode": {
       "source": "Claude Code saved records",
       "scope": "recorded-this-mac",
-      "generatedAt": "2026-12-11T01:04:09.502Z",
+      "generatedAt": "2026-12-12T00:57:23.787Z",
       "coverage": "Available Claude Code records from this Mac, including subagents; duplicate requests counted once.",
       "pricing": {
         "checkedAt": "2026-11-30",
@@ -1628,13 +1643,13 @@
     }
   },
   "dailyCoverage": {
-    "totalTokens": 50243787098,
+    "totalTokens": 51347413642,
     "available": true,
     "lifetimeMinusDailyTokens": 0
   },
   "range": {
     "startDate": "2026-01-07",
-    "endDate": "2026-12-08"
+    "endDate": "2026-12-11"
   },
   "daily": [
     {
@@ -3855,21 +3870,45 @@
     },
     {
       "date": "2026-12-08",
-      "totalTokens": 84705450,
-      "totalCost": 114.48057659257032,
+      "totalTokens": 201270175,
+      "totalCost": 272.0193999900541,
       "sources": {
-        "codex": 84705450
+        "codex": 201270175
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "totalTokens": 119910943,
+      "totalCost": 162.0612828855621,
+      "sources": {
+        "codex": 119910943
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "totalTokens": 412858383,
+      "totalCost": 557.9837629918292,
+      "sources": {
+        "codex": 412858383
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "totalTokens": 454292493,
+      "totalCost": 613.9825305256771,
+      "sources": {
+        "codex": 454292493
       }
     }
   ],
   "theme": {
-    "date": "2026-12-10",
-    "name": "blue 198",
-    "hue": 198,
-    "saturation": 82,
-    "lightness": 60,
-    "hex": "#45baed",
-    "light": "#9cd8f2",
-    "dark": "#0b92cb"
+    "date": "2026-12-11",
+    "name": "blue 249",
+    "hue": 249,
+    "saturation": 78,
+    "lightness": 56,
+    "hex": "#5237e6",
+    "light": "#9b8dec",
+    "dark": "#270eb4"
   }
 }
