@@ -20,16 +20,16 @@ for my full profile, visit [ganeshtalluri.com](https://ganeshtalluri.com/)
   <tbody>
     <tr>
       <td width="18%">recorded tokens</td>
-      <td width="36%">56,200,012,939 (56.2B)</td>
+      <td width="36%">60,037,581,561 (60.04B)</td>
       <td rowspan="6" width="46%" valign="middle" align="right"><img src="./assets/codex-token-trend.svg" alt="Tokens over time" width="500"></td>
     </tr>
     <tr>
       <td>est. API cost</td>
-      <td>$74,274.84</td>
+      <td>$79,461.37</td>
     </tr>
     <tr>
       <td>Codex tokens</td>
-      <td>53,945,710,424</td>
+      <td>57,783,279,046</td>
     </tr>
     <tr>
       <td>Claude Code tokens</td>
@@ -37,11 +37,11 @@ for my full profile, visit [ganeshtalluri.com](https://ganeshtalluri.com/)
     </tr>
     <tr>
       <td>daily history</td>
-      <td>Jan 7, 2026 -&gt; Dec 13, 2026</td>
+      <td>Jan 7, 2026 -&gt; Dec 15, 2026</td>
     </tr>
     <tr>
       <td>updated</td>
-      <td>Dec 14, 2026, 6:00 PM MST</td>
+      <td>Dec 16, 2026, 12:31 AM MST</td>
     </tr>
   </tbody>
 </table>
