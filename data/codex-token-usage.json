@@ -2,14 +2,14 @@
   "schemaVersion": 2,
   "source": "Codex account + Claude Code records",
   "scope": "recorded-usage",
-  "generatedAt": "2026-12-18T09:05:17.510Z",
+  "generatedAt": "2026-12-19T13:55:21.282Z",
   "totals": {
-    "totalTokens": 61817415153,
-    "totalCost": 81867.22640233471
+    "totalTokens": 63513619295,
+    "totalCost": 84151.7044269436
   },
   "sources": {
     "codex": {
-      "generatedAt": "2026-12-18T09:05:16.678Z",
+      "generatedAt": "2026-12-19T13:55:20.381Z",
       "source": "OpenAI Codex account/usage/read",
       "scope": "account-lifetime",
       "pricing": {
@@ -27,23 +27,23 @@
       },
       "range": {
         "startDate": "2026-01-07",
-        "endDate": "2026-12-17"
+        "endDate": "2026-12-19"
       },
       "totals": {
-        "totalTokens": 59562966669,
-        "totalCost": 80500.1657842697
+        "totalTokens": 61247705092,
+        "totalCost": 82777.11285287859
       },
       "summary": {
-        "lifetimeTokens": 59562966669,
+        "lifetimeTokens": 61247705092,
         "peakDailyTokens": 4164578552,
         "longestRunningTurnSec": 397549,
-        "currentStreakDays": 169,
-        "longestStreakDays": 169
+        "currentStreakDays": 171,
+        "longestStreakDays": 171
       },
       "dailyCoverage": {
         "available": true,
-        "totalTokens": 59562966669,
-        "lifetimeMinusDailyTokens": 0,
+        "totalTokens": 61162255829,
+        "lifetimeMinusDailyTokens": 85449263,
         "note": "Daily buckets are the history returned by OpenAI and can differ from the lifetime counter. No missing tokens are assigned to invented dates."
       },
       "daily": [
@@ -1474,15 +1474,25 @@
         },
         {
           "date": "2026-12-17",
-          "totalTokens": 259669753,
-          "totalCost": 350.94723004352517
+          "totalTokens": 1724678540,
+          "totalCost": 2330.926684127555
+        },
+        {
+          "date": "2026-12-18",
+          "totalTokens": 112795727,
+          "totalCost": 152.44497094505905
+        },
+        {
+          "date": "2026-12-19",
+          "totalTokens": 21484646,
+          "totalCost": 29.03679352352487
         }
       ]
     },
     "claudeCode": {
       "source": "Claude Code saved records",
       "scope": "recorded-this-mac",
-      "generatedAt": "2026-12-18T09:05:16.683Z",
+      "generatedAt": "2026-12-19T13:55:20.390Z",
       "coverage": "Available Claude Code records from this Mac, including subagents; duplicate requests counted once.",
       "pricing": {
         "checkedAt": "2026-11-30",
@@ -1520,15 +1530,15 @@
         }
       },
       "totals": {
-        "totalTokens": 2254448484,
-        "knownCost": 1367.0606180650018,
+        "totalTokens": 2265914203,
+        "knownCost": 1374.591574065002,
         "unpricedTokens": 0,
-        "requests": 5829,
-        "input_tokens": 12168,
-        "output_tokens": 13390886,
-        "cache_creation_input_tokens": 43166684,
-        "cache_read_input_tokens": 2197878746,
-        "totalCost": 1367.0606180650018
+        "requests": 5896,
+        "input_tokens": 12304,
+        "output_tokens": 13443261,
+        "cache_creation_input_tokens": 43366192,
+        "cache_read_input_tokens": 2209092446,
+        "totalCost": 1374.591574065002
       },
       "models": [
         {
@@ -1557,15 +1567,15 @@
         },
         {
           "model": "claude-fable-5-2",
-          "totalTokens": 1386955622,
-          "knownCost": 1051.4836159999988,
+          "totalTokens": 1398421341,
+          "knownCost": 1059.0145719999991,
           "unpricedTokens": 0,
-          "requests": 3499,
-          "input_tokens": 7240,
-          "output_tokens": 9968375,
-          "cache_creation_input_tokens": 32572737,
-          "cache_read_input_tokens": 1344407270,
-          "totalCost": 1051.4836159999988
+          "requests": 3566,
+          "input_tokens": 7376,
+          "output_tokens": 10020750,
+          "cache_creation_input_tokens": 32772245,
+          "cache_read_input_tokens": 1355620970,
+          "totalCost": 1059.0145719999991
         }
       ],
       "daily": [
@@ -1691,15 +1701,15 @@
         },
         {
           "date": "2026-12-18",
-          "totalTokens": 145969,
-          "knownCost": 0.5862596,
+          "totalTokens": 11611688,
+          "knownCost": 8.117215599999998,
           "unpricedTokens": 0,
-          "requests": 2,
-          "input_tokens": 4,
-          "output_tokens": 361,
-          "cache_creation_input_tokens": 34346,
-          "cache_read_input_tokens": 111258,
-          "totalCost": 0.5862596
+          "requests": 69,
+          "input_tokens": 140,
+          "output_tokens": 52736,
+          "cache_creation_input_tokens": 233854,
+          "cache_read_input_tokens": 11324958,
+          "totalCost": 8.117215599999998
         }
       ],
       "range": {
@@ -1709,13 +1719,13 @@
     }
   },
   "dailyCoverage": {
-    "totalTokens": 61817415153,
+    "totalTokens": 63428170032,
     "available": true,
-    "lifetimeMinusDailyTokens": 0
+    "lifetimeMinusDailyTokens": 85449263
   },
   "range": {
     "startDate": "2026-01-07",
-    "endDate": "2026-12-18"
+    "endDate": "2026-12-19"
   },
   "daily": [
     {
@@ -4010,29 +4020,38 @@
     },
     {
       "date": "2026-12-17",
-      "totalTokens": 259669753,
-      "totalCost": 350.94723004352517,
+      "totalTokens": 1724678540,
+      "totalCost": 2330.926684127555,
       "sources": {
-        "codex": 259669753
+        "codex": 1724678540
       }
     },
     {
       "date": "2026-12-18",
-      "totalTokens": 145969,
-      "totalCost": 0.5862596,
+      "totalTokens": 124407415,
+      "totalCost": 160.56218654505906,
       "sources": {
-        "claudeCode": 145969
+        "codex": 112795727,
+        "claudeCode": 11611688
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "totalTokens": 21484646,
+      "totalCost": 29.03679352352487,
+      "sources": {
+        "codex": 21484646
       }
     }
   ],
   "theme": {
-    "date": "2026-12-18",
-    "name": "blue 202",
-    "hue": 202,
-    "saturation": 82,
-    "lightness": 56,
-    "hex": "#33a7eb",
-    "light": "#8acaef",
-    "dark": "#0a78b8"
+    "date": "2026-12-19",
+    "name": "blue 253",
+    "hue": 253,
+    "saturation": 79,
+    "lightness": 52,
+    "hex": "#4e24e5",
+    "light": "#937bea",
+    "dark": "#2c0ba2"
   }
 }
