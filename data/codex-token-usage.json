@@ -2,14 +2,14 @@
   "schemaVersion": 2,
   "source": "Codex account + Claude Code records",
   "scope": "recorded-usage",
-  "generatedAt": "2027-01-01T00:59:09.371Z",
+  "generatedAt": "2027-01-02T01:06:06.812Z",
   "totals": {
-    "totalTokens": 66655349902,
-    "totalCost": 88393.09219475476
+    "totalTokens": 67187640098,
+    "totalCost": 89112.4896898705
   },
   "sources": {
     "codex": {
-      "generatedAt": "2027-01-01T00:59:08.422Z",
+      "generatedAt": "2027-01-02T01:06:05.938Z",
       "source": "OpenAI Codex account/usage/read",
       "scope": "account-lifetime",
       "pricing": {
@@ -27,22 +27,22 @@
       },
       "range": {
         "startDate": "2026-01-07",
-        "endDate": "2026-12-31"
+        "endDate": "2027-01-01"
       },
       "totals": {
-        "totalTokens": 64377946173,
-        "totalCost": 87007.67657488976
+        "totalTokens": 64910236369,
+        "totalCost": 87727.0740700055
       },
       "summary": {
-        "lifetimeTokens": 64377946173,
+        "lifetimeTokens": 64910236369,
         "peakDailyTokens": 4164578552,
         "longestRunningTurnSec": 397549,
-        "currentStreakDays": 183,
-        "longestStreakDays": 183
+        "currentStreakDays": 184,
+        "longestStreakDays": 184
       },
       "dailyCoverage": {
         "available": true,
-        "totalTokens": 64292496910,
+        "totalTokens": 64824787106,
         "lifetimeMinusDailyTokens": 85449263,
         "note": "Daily buckets are the history returned by OpenAI and can differ from the lifetime counter. No missing tokens are assigned to invented dates."
       },
@@ -1544,15 +1544,20 @@
         },
         {
           "date": "2026-12-31",
-          "totalTokens": 232175451,
-          "totalCost": 313.7883040715805
+          "totalTokens": 379461060,
+          "totalCost": 512.8468232354343
+        },
+        {
+          "date": "2027-01-01",
+          "totalTokens": 385004587,
+          "totalCost": 520.3389759518946
         }
       ]
     },
     "claudeCode": {
       "source": "Claude Code saved records",
       "scope": "recorded-this-mac",
-      "generatedAt": "2027-01-01T00:59:08.436Z",
+      "generatedAt": "2027-01-02T01:06:05.953Z",
       "coverage": "Available Claude Code records from this Mac, including subagents; duplicate requests counted once.",
       "pricing": {
         "checkedAt": "2026-11-30",
@@ -1791,13 +1796,13 @@
     }
   },
   "dailyCoverage": {
-    "totalTokens": 66569900639,
+    "totalTokens": 67102190835,
     "available": true,
     "lifetimeMinusDailyTokens": 85449263
   },
   "range": {
     "startDate": "2026-01-07",
-    "endDate": "2026-12-31"
+    "endDate": "2027-01-01"
   },
   "daily": [
     {
@@ -4206,21 +4211,29 @@
     },
     {
       "date": "2026-12-31",
-      "totalTokens": 232175451,
-      "totalCost": 313.7883040715805,
+      "totalTokens": 379461060,
+      "totalCost": 512.8468232354343,
       "sources": {
-        "codex": 232175451
+        "codex": 379461060
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "totalTokens": 385004587,
+      "totalCost": 520.3389759518946,
+      "sources": {
+        "codex": 385004587
       }
     }
   ],
   "theme": {
-    "date": "2026-12-31",
-    "name": "green 164",
-    "hue": 164,
-    "saturation": 82,
+    "date": "2027-01-01",
+    "name": "green 128",
+    "hue": 128,
+    "saturation": 86,
     "lightness": 56,
-    "hex": "#33ebba",
-    "light": "#8aefd4",
-    "dark": "#0ab88a"
+    "hex": "#2eef48",
+    "light": "#88f296",
+    "dark": "#08ba20"
   }
 }
